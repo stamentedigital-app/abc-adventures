@@ -1,148 +1,20 @@
-Downloading kokoro-v1.0.onnx ...
-Downloading voices-v1.0.bin ...
-[0;93m2026-12-25 13:51:32.051371642 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-/home/runner/work/abc-adventures/abc-adventures/tools/generate_audio.py:104: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+[0;93m2026-12-25 14:16:06.495364684 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/abc-adventures/abc-adventures/tools/generate_audio.py:107: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
   from piper import PiperVoice, SynthesisConfig
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[1/136] OK     a-en                 kokoro-0.85      score 1.00  expected: 'Avocado'                  heard: 'Avocado'
-[2/136] OK     a-fr                 kokoro-0.85      score 1.00  expected: 'un avocat'                heard: 'Un avocat'
-[3/136] OK     a-phrase             piper-1.15       score 1.00  expected: "c'est un avocat"          heard: "C'est un avocat."
-[4/136] OK     letter-a             piper-1.15       score 1.00  expected: 'a'                        heard: 'Ah !'
-[5/136] OK     b-en                 kokoro-0.85      score 1.00  expected: 'Boat'                     heard: 'boat'
-[6/136] OK     b-fr                 piper-1.15       score 1.00  expected: 'un bateau'                heard: 'Un bateau'
-[7/136] OK     b-phrase             piper-1.15       score 1.00  expected: "c'est un bateau"          heard: "C'est un bateau."
-[8/136] OK     letter-b             piper-1.15       score 1.00  expected: 'bé'                       heard: 'B'
-[9/136] OK     c-en                 kokoro-0.85      score 1.00  expected: 'Camel'                    heard: 'camel'
-[10/136] OK     c-fr                 kokoro-0.85      score 1.00  expected: 'un chameau'               heard: 'Un chameau'
-[11/136] OK     c-phrase             kokoro-1.0       score 1.00  expected: "c'est un chameau"         heard: "C'est un chameau."
-[12/136] OK     letter-c             piper-1.15       score 1.00  expected: 'cé'                       heard: 'C'
-[13/136] OK     d-en                 kokoro-0.85      score 1.00  expected: 'Dolphin'                  heard: 'Dolphin'
-[14/136] OK     d-fr                 piper-1.15       score 1.00  expected: 'un dauphin'               heard: 'Un dauphin'
-[15/136] OK     d-phrase             piper-1.15       score 1.00  expected: "c'est un dauphin"         heard: "C'est un dauphin."
-[16/136] OK     letter-d             piper-1.0        score 1.00  expected: 'dé'                       heard: 'D'
-[17/136] OK     e-en                 kokoro-0.85      score 1.00  expected: 'Elephant'                 heard: 'Elephant'
-[18/136] OK     e-fr                 kokoro-0.85      score 1.00  expected: 'un éléphant'              heard: 'Un éléphant'
-[19/136] OK     e-phrase             piper-1.15       score 1.00  expected: "c'est un éléphant"        heard: "C'est un éléphant."
-[20/136] LISTEN letter-e             piper-1.15       score 0.40  expected: 'eu'                       heard: 'Oui.'
-[21/136] OK     f-en                 kokoro-0.85      score 1.00  expected: 'Flower'                   heard: 'flower'
-[22/136] OK     f-fr                 kokoro-0.85      score 1.00  expected: 'une fleur'                heard: 'une fleur'
-[23/136] OK     f-phrase             piper-1.15       score 1.00  expected: "c'est une fleur"          heard: "C'est une fleur."
-[24/136] OK     letter-f             piper-1.15       score 1.00  expected: 'effe'                     heard: 'F'
-[25/136] OK     g-en                 kokoro-0.85      score 1.00  expected: 'Gorilla'                  heard: 'Gorilla.'
-[26/136] OK     g-fr                 kokoro-0.85      score 1.00  expected: 'un gorille'               heard: 'un gorille'
-[27/136] OK     g-phrase             piper-1.15       score 1.00  expected: "c'est un gorille"         heard: "C'est un gorille."
-[28/136] OK     letter-g             piper-1.15       score 1.00  expected: 'gé'                       heard: "J'ai"
-[29/136] OK     h-en                 kokoro-0.85      score 1.00  expected: 'Helicopter'               heard: 'Helicopter'
-[30/136] OK     h-fr                 kokoro-0.85      score 1.00  expected: 'un hélicoptère'           heard: 'Un hélicoptère'
-[31/136] OK     h-phrase             kokoro-0.85      score 1.00  expected: "c'est un hélicoptère"     heard: "C'est un hélicoptère."
-[32/136] OK     letter-h             kokoro-0.9-bare  score 0.89  expected: 'ache'                     heard: 'Lâche'
-[33/136] OK     i-en                 kokoro-1.0       score 1.00  expected: 'Iguana'                   heard: 'iguana'
-[34/136] LISTEN i-fr                 piper-1.15       score 0.75  expected: 'un iguane'                heard: 'Unigene'
-[35/136] OK     i-phrase             kokoro-0.85      score 0.90  expected: "c'est un iguane"          heard: "C'est en Igane."
-[36/136] LISTEN letter-i             kokoro-0.85      score 0.50  expected: 'i'                        heard: 'Oui.'
-[37/136] OK     j-en                 kokoro-0.85      score 1.00  expected: 'Jaguar'                   heard: 'Jaguar'
-[38/136] OK     j-fr                 piper-1.15       score 1.00  expected: 'un jaguar'                heard: 'Un Jaguar'
-[39/136] OK     j-phrase             piper-1.15       score 1.00  expected: "c'est un jaguar"          heard: "C'est un jaguar."
-[40/136] OK     letter-j             kokoro-0.85      score 1.00  expected: 'ji'                       heard: "J'y."
-[41/136] OK     k-en                 kokoro-0.85      score 1.00  expected: 'Koala'                    heard: 'Koala'
-[42/136] OK     k-fr                 kokoro-1.0       score 1.00  expected: 'un koala'                 heard: 'Un koala.'
-[43/136] OK     k-phrase             kokoro-1.0       score 1.00  expected: "c'est un koala"           heard: "C'est un koala."
-[44/136] LISTEN letter-k             piper-1.15       score 0.57  expected: 'ka'                       heard: 'Tchao!'
-[45/136] OK     l-en                 kokoro-1.0       score 1.00  expected: 'Lion'                     heard: 'Lion'
-[46/136] OK     l-fr                 kokoro-0.85      score 1.00  expected: 'un lion'                  heard: 'Un lion'
-[47/136] OK     l-phrase             piper-1.15       score 1.00  expected: "c'est un lion"            heard: "C'est un lion."
-[48/136] OK     letter-l             piper-1.15       score 1.00  expected: 'elle'                     heard: 'L'
-[49/136] OK     m-en                 kokoro-0.85      score 1.00  expected: 'Mango'                    heard: 'Mango'
-[50/136] OK     m-fr                 kokoro-0.85      score 1.00  expected: 'une mangue'               heard: 'une mangue'
-[51/136] OK     m-phrase             piper-1.15       score 1.00  expected: "c'est une mangue"         heard: "C'est une mangue."
-[52/136] LISTEN letter-m             piper-1.15       score 0.67  expected: 'emme'                     heard: 'Om'
-[53/136] OK     n-en                 kokoro-0.85      score 1.00  expected: 'Nest'                     heard: 'Nest'
-[54/136] LISTEN n-fr                 piper-1.15       score 0.44  expected: 'un nid'                   heard: 'Ani'
-[55/136] OK     n-phrase             kokoro-0.9-bare  score 1.00  expected: "c'est un nid"             heard: "C'est un nid."
-[56/136] OK     letter-n             piper-1.15       score 1.00  expected: 'enne'                     heard: 'N'
-[57/136] OK     o-en                 kokoro-1.0       score 1.00  expected: 'Orca'                     heard: 'Orca'
-[58/136] OK     o-fr                 kokoro-0.85      score 1.00  expected: 'une orque'                heard: 'une orque'
-[59/136] OK     o-phrase             piper-1.15       score 1.00  expected: "c'est une orque"          heard: "C'est une orque."
-[60/136] OK     letter-o             piper-1.15       score 1.00  expected: 'o'                        heard: 'Oh !'
-[61/136] OK     p-en                 kokoro-0.85      score 1.00  expected: 'Parrot'                   heard: 'Parrot'
-[62/136] OK     p-fr                 piper-1.15       score 1.00  expected: 'un perroquet'             heard: 'Un perroquet'
-[63/136] OK     p-phrase             kokoro-0.85      score 1.00  expected: "c'est un perroquet"       heard: "C'est un perroquet."
-[64/136] OK     letter-p             piper-1.0        score 1.00  expected: 'pé'                       heard: 'P.'
-[65/136] OK     q-en                 kokoro-0.85      score 1.00  expected: 'Quetzal'                  heard: 'Quetzal'
-[66/136] LISTEN q-fr                 kokoro-0.85      score 0.64  expected: 'un quetzal'               heard: 'Enquête sale'
-[67/136] LISTEN q-phrase             kokoro-1.0       score 0.76  expected: "c'est un quetzal"         heard: "C'est enquête sale."
-[68/136] OK     letter-q             piper-1.15       score 1.00  expected: 'ku'                       heard: 'Q'
-[69/136] OK     r-en                 kokoro-0.85      score 1.00  expected: 'Robot'                    heard: 'robot'
-[70/136] OK     r-fr                 piper-1.15       score 1.00  expected: 'un robot'                 heard: 'Un robot'
-[71/136] OK     r-phrase             piper-1.15       score 1.00  expected: "c'est un robot"           heard: "C'est un robot."
-[72/136] OK     letter-r             kokoro-0.85      score 0.86  expected: 'erre'                     heard: 'zère'
-[73/136] OK     s-en                 kokoro-1.0       score 1.00  expected: 'Snake'                    heard: 'Snake'
-[74/136] OK     s-fr                 piper-1.15       score 1.00  expected: 'un serpent'               heard: 'Un serpent.'
-[75/136] OK     s-phrase             piper-1.15       score 1.00  expected: "c'est un serpent"         heard: "C'est un serpent."
-[76/136] OK     letter-s             piper-1.15       score 1.00  expected: 'esse'                     heard: 'S'
-[77/136] OK     t-en                 kokoro-0.85      score 1.00  expected: 'Tiger'                    heard: 'Tiger'
-[78/136] OK     t-fr                 kokoro-0.85      score 1.00  expected: 'un tigre'                 heard: 'Un tigre'
-[79/136] OK     t-phrase             kokoro-0.85      score 1.00  expected: "c'est un tigre"           heard: "C'est un tigre !"
-[80/136] OK     letter-t             piper-1.0        score 1.00  expected: 'té'                       heard: 'T.'
-[81/136] OK     u-en                 kokoro-1.0       score 1.00  expected: 'Ukulele'                  heard: 'Ukulele'
-[82/136] OK     u-fr                 kokoro-1.0       score 0.90  expected: 'un ukulélé'               heard: 'Un uculélé.'
-[83/136] OK     u-phrase             piper-1.15       score 0.94  expected: "c'est un ukulélé"         heard: "C'est un uculélé."
-[84/136] LISTEN letter-u             kokoro-0.9-bare  score 0.67  expected: 'u'                        heard: 'Huit'
-[85/136] OK     v-en                 kokoro-0.85      score 1.00  expected: 'Volcano'                  heard: 'Volcano'
-[86/136] OK     v-fr                 kokoro-0.85      score 1.00  expected: 'un volcan'                heard: 'Un volcan'
-[87/136] OK     v-phrase             piper-1.15       score 1.00  expected: "c'est un volcan"          heard: "C'est un volcan."
-[88/136] OK     letter-v             kokoro-0.85      score 1.00  expected: 'vé'                       heard: 'V'
-[89/136] OK     w-en                 kokoro-0.85      score 1.00  expected: 'Wagon'                    heard: 'Wagon'
-[90/136] OK     w-fr                 piper-1.15       score 1.00  expected: 'un wagon'                 heard: 'Un wagon'
-[91/136] OK     w-phrase             piper-1.15       score 1.00  expected: "c'est un wagon"           heard: "C'est un wagon."
-[92/136] OK     letter-w             piper-1.15       score 1.00  expected: 'double vé'                heard: 'W'
-[93/136] OK     x-en                 kokoro-0.85      score 1.00  expected: 'Xylophone'                heard: 'Xylophone'
-[94/136] OK     x-fr                 kokoro-0.85      score 1.00  expected: 'un xylophone'             heard: 'Un xylophone'
-[95/136] OK     x-phrase             piper-1.15       score 1.00  expected: "c'est un xylophone"       heard: "C'est un xylophone."
-[96/136] OK     letter-x             kokoro-1.0       score 1.00  expected: 'ixe'                      heard: 'X'
-[97/136] OK     y-en                 kokoro-0.85      score 1.00  expected: 'Yo-yo'                    heard: 'Yo-Yo!'
-[98/136] OK     y-fr                 kokoro-1.0       score 0.89  expected: 'un yo-yo'                 heard: 'A un yo-yo.'
-[99/136] OK     y-phrase             piper-1.15       score 1.00  expected: "c'est un yo-yo"           heard: "C'est un yo-yo."
-[100/136] OK     letter-y             kokoro-0.85      score 1.00  expected: 'i grec'                   heard: 'Y'
-[101/136] OK     z-en                 kokoro-0.85      score 1.00  expected: 'Zoo'                      heard: 'Zoo'
-[102/136] OK     z-fr                 kokoro-0.85      score 1.00  expected: 'un zoo'                   heard: 'un zoo'
-[103/136] OK     z-phrase             kokoro-1.0       score 1.00  expected: "c'est un zoo"             heard: "C'est un zoo."
-[104/136] OK     letter-z             kokoro-0.85      score 1.00  expected: 'zède'                     heard: 'Z'
-[105/136] OK     color-rouge          kokoro-0.85      score 1.00  expected: 'rouge'                    heard: 'rouge'
-[106/136] OK     color-orange         piper-1.15       score 1.00  expected: 'orange'                   heard: 'orange'
-[107/136] OK     color-jaune          kokoro-0.85      score 1.00  expected: 'jaune'                    heard: 'jaune'
-[108/136] OK     color-vert           piper-1.15       score 1.00  expected: 'vert'                     heard: 'vert'
-[109/136] OK     color-bleu           kokoro-0.85      score 1.00  expected: 'bleu'                     heard: 'bleu'
-[110/136] OK     color-violet         piper-1.15       score 1.00  expected: 'violet'                   heard: 'VIOLET'
-[111/136] OK     color-rose           kokoro-0.85      score 1.00  expected: 'rose'                     heard: 'rose'
-[112/136] OK     color-marron         piper-1.15       score 1.00  expected: 'marron'                   heard: 'Marron'
-[113/136] OK     color-noir           kokoro-0.85      score 1.00  expected: 'noir'                     heard: 'Noir'
-[114/136] OK     color-blanc          piper-1.15       score 1.00  expected: 'blanc'                    heard: 'blanc'
-[115/136] LISTEN number-1             kokoro-0.85      score 0.00  expected: 'un'                       heard: 'Zoé'
-[116/136] OK     number-2             kokoro-0.85      score 1.00  expected: 'deux'                     heard: 'Deux'
-[117/136] OK     number-3             piper-1.15       score 1.00  expected: 'trois'                    heard: '3'
-[118/136] OK     number-4             kokoro-0.85      score 1.00  expected: 'quatre'                   heard: '4'
-[119/136] OK     number-5             kokoro-0.85      score 1.00  expected: 'cinq'                     heard: '5'
-[120/136] LISTEN number-6             piper-1.15       score 0.67  expected: 'six'                      heard: 'Sis.'
-[121/136] OK     number-7             piper-1.15       score 0.86  expected: 'sept'                     heard: 'SET'
-[122/136] OK     number-8             piper-1.15       score 1.00  expected: 'huit'                     heard: '8'
-[123/136] OK     number-9             kokoro-0.85      score 1.00  expected: 'neuf'                     heard: 'neuf'
-[124/136] OK     number-10            kokoro-0.85      score 1.00  expected: 'dix'                      heard: '10'
-[125/136] OK     word-bonjour         kokoro-0.85      score 1.00  expected: 'Bonjour'                  heard: 'Bonjour!'
-[126/136] OK     word-au-revoir       kokoro-0.85      score 1.00  expected: 'Au revoir'                heard: 'Au revoir.'
-[127/136] OK     word-merci           kokoro-0.85      score 1.00  expected: 'Merci'                    heard: 'Merci'
-[128/136] OK     word-s-il-te-plait   piper-1.15       score 1.00  expected: "S'il te plaît"            heard: "S'il te plaît."
-[129/136] OK     word-oui             kokoro-0.85      score 1.00  expected: 'Oui'                      heard: 'Oui.'
-[130/136] OK     word-non             piper-1.15       score 1.00  expected: 'Non'                      heard: 'Non.'
-[131/136] OK     talk-cest-un         piper-1.15       score 1.00  expected: "C'est un lion !"          heard: "C'est un lion."
-[132/136] OK     talk-cest-une        piper-1.15       score 1.00  expected: "C'est une fleur !"        heard: "C'est une fleur."
-[133/136] OK     talk-je-mappelle     kokoro-0.85      score 1.00  expected: "Je m'appelle Léa."        heard: "Je m'appelle Léa."
-[134/136] OK     talk-jai-ans         piper-1.15       score 1.00  expected: "J'ai cinq ans."           heard: "J'ai 5 ans"
-[135/136] OK     talk-jaime           kokoro-0.85      score 1.00  expected: "J'aime les couleurs."     heard: "J'aime les couleurs !"
-[136/136] OK     talk-bravo           piper-1.15       score 1.00  expected: 'Bravo !'                  heard: 'Bravo!'
+[1/11] OK     letter-e             piper-alt0       score 0.80  expected: 'eu'                       heard: 'Uh.'
+[2/11] LISTEN i-fr                 kokoro-alt0      score 0.63  expected: 'un iguane'                heard: 'On y gagne !'
+[3/11] LISTEN letter-i             kokoro-0.85      score 0.50  expected: 'i'                        heard: 'Oui.'
+[4/11] OK     letter-k             piper-1.15       score 0.80  expected: 'ka'                       heard: 'Car'
+[5/11] OK     letter-m             piper-alt0       score 1.00  expected: 'emme'                     heard: 'M'
+[6/11] LISTEN n-fr                 piper-alt0       score 0.44  expected: 'un nid'                   heard: 'Ani'
+[7/11] LISTEN q-fr                 kokoro-0.85      score 0.64  expected: 'un quetzal'               heard: 'Enquête sale.'
+[8/11] OK     q-phrase             piper-alt0       score 0.86  expected: "c'est un quetzal"         heard: "C'est un quête sale."
+[9/11] LISTEN letter-u             piper-alt1       score 0.67  expected: 'u'                        heard: 'Tu !'
+[10/11] LISTEN number-1             kokoro-0.85      score 0.00  expected: 'un'                       heard: 'Zoé'
+[11/11] OK     number-6             piper-alt0       score 1.00  expected: 'six'                      heard: '6'
 
-SUMMARY
-125 of 136 clips understood clearly by the recognizer.
-Listen to: letter-e, i-fr, letter-i, letter-k, letter-m, n-fr, q-fr, q-phrase, letter-u, number-1, number-6
+SUMMARY (all clips)
+130 of 136 clips understood clearly by the recognizer.
+Listen to: i-fr, letter-i, n-fr, q-fr, letter-u, number-1
 Piper voice dataset: siwis | language: fr_FR
 exit code: 0

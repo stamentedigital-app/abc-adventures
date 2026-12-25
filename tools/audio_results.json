@@ -114,9 +114,9 @@
   "expected": "c'est un éléphant"
  },
  "letter-e": {
-  "engine": "piper-1.15",
-  "score": 0.4,
-  "heard": "Oui.",
+  "engine": "piper-alt0",
+  "score": 0.8,
+  "heard": "Uh.",
   "expected": "eu"
  },
  "f-en": {
@@ -198,9 +198,9 @@
   "expected": "Iguana"
  },
  "i-fr": {
-  "engine": "piper-1.15",
-  "score": 0.75,
-  "heard": "Unigene",
+  "engine": "kokoro-alt0",
+  "score": 0.63,
+  "heard": "On y gagne !",
   "expected": "un iguane"
  },
  "i-phrase": {
@@ -259,8 +259,8 @@
  },
  "letter-k": {
   "engine": "piper-1.15",
-  "score": 0.57,
-  "heard": "Tchao!",
+  "score": 0.8,
+  "heard": "Car",
   "expected": "ka"
  },
  "l-en": {
@@ -306,9 +306,9 @@
   "expected": "c'est une mangue"
  },
  "letter-m": {
-  "engine": "piper-1.15",
-  "score": 0.67,
-  "heard": "Om",
+  "engine": "piper-alt0",
+  "score": 1.0,
+  "heard": "M",
   "expected": "emme"
  },
  "n-en": {
@@ -318,7 +318,7 @@
   "expected": "Nest"
  },
  "n-fr": {
-  "engine": "piper-1.15",
+  "engine": "piper-alt0",
   "score": 0.44,
   "heard": "Ani",
   "expected": "un nid"
@@ -392,13 +392,13 @@
  "q-fr": {
   "engine": "kokoro-0.85",
   "score": 0.64,
-  "heard": "Enquête sale",
+  "heard": "Enquête sale.",
   "expected": "un quetzal"
  },
  "q-phrase": {
-  "engine": "kokoro-1.0",
-  "score": 0.76,
-  "heard": "C'est enquête sale.",
+  "engine": "piper-alt0",
+  "score": 0.86,
+  "heard": "C'est un quête sale.",
   "expected": "c'est un quetzal"
  },
  "letter-q": {
@@ -498,9 +498,9 @@
   "expected": "c'est un ukulélé"
  },
  "letter-u": {
-  "engine": "kokoro-0.9-bare",
+  "engine": "piper-alt1",
   "score": 0.67,
-  "heard": "Huit",
+  "heard": "Tu !",
   "expected": "u"
  },
  "v-en": {
@@ -714,9 +714,9 @@
   "expected": "cinq"
  },
  "number-6": {
-  "engine": "piper-1.15",
-  "score": 0.67,
-  "heard": "Sis.",
+  "engine": "piper-alt0",
+  "score": 1.0,
+  "heard": "6",
   "expected": "six"
  },
  "number-7": {
