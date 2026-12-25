@@ -14,3 +14,5 @@ Make the audio on your own computer instead:
 Test locally:
 
     python -m http.server 8000     # then open http://localhost:8000/french/
+
+Voice credits: Kokoro TTS (Apache 2.0); Piper voice fr_FR-siwis-medium, trained on the SIWIS French Speech Synthesis Database (Idiap Research Institute, CC BY 4.0) and the Hi-Fi TTS dataset (CC BY 4.0).
