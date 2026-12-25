@@ -88,6 +88,9 @@ def main():
     a = ap.parse_args()
 
     clips = json.load(open(os.path.join(HERE, "audio_list.json"), encoding="utf-8"))
+    redo = os.path.join(HERE, "redo.txt")
+    if not a.only and os.path.exists(redo) and open(redo).read().strip():
+        a.only = ",".join(open(redo).read().split())
     if a.only:
         want = set(a.only.split(","))
         clips = [c for c in clips if c["id"] in want]
@@ -127,6 +130,10 @@ def main():
     def candidates(c):
         t = c["text"]; bare = t.rstrip(" .!")
         out = [("kokoro-0.85", lambda: kokoro(t, c["lang"], 0.85))]
+        for k, alt in enumerate(c.get("alts", [])):
+            out.append((f"kokoro-alt{k}", lambda alt=alt: kokoro(alt, c["lang"], 0.85)))
+            if c["lang"] == "fr" and piper:
+                out.append((f"piper-alt{k}", lambda alt=alt: piper_say(alt, 1.15)))
         if c["lang"] == "fr" and piper:
             out.append(("piper-1.15", lambda: piper_say(t, 1.15)))
         out.append(("kokoro-1.0", lambda: kokoro(t, c["lang"], 1.0)))
@@ -141,6 +148,8 @@ def main():
         from faster_whisper import WhisperModel
         model = WhisperModel(a.whisper, device="cpu", compute_type="int8")
 
+    resf = os.path.join(HERE, "audio_results.json")
+    results = json.load(open(resf)) if os.path.exists(resf) else {}
     bad = []
     tmp = tempfile.mkdtemp()
     for i, c in enumerate(clips, 1):
@@ -169,10 +178,13 @@ def main():
         to_mp3(x, sr, os.path.join(OUT, c["id"] + ".mp3"))
         ok = sc >= 0.8
         print(f"[{i}/{len(clips)}] {'OK    ' if ok else 'LISTEN'} {c['id']:<20} {name:<16} score {sc:.2f}  expected: {c['expect']!r:<26} heard: {heard!r}", flush=True)
-        if not ok:
-            bad.append(c["id"])
-    print("\nSUMMARY")
-    print(f"{len(clips) - len(bad)} of {len(clips)} clips understood clearly by the recognizer.")
+        results[c["id"]] = {"engine": name, "score": round(sc, 2), "heard": heard, "expected": c["expect"]}
+    if model:
+        json.dump(results, open(resf, "w"), ensure_ascii=False, indent=1)
+    allids = [c["id"] for c in json.load(open(os.path.join(HERE, "audio_list.json"), encoding="utf-8"))]
+    bad = [i for i in allids if i in results and results[i]["score"] < 0.8]
+    print("\nSUMMARY (all clips)")
+    print(f"{len(allids) - len(bad)} of {len(allids)} clips understood clearly by the recognizer.")
     print("Listen to: " + (", ".join(bad) if bad else "none"))
     if piper:
         try:

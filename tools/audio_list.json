@@ -117,7 +117,11 @@
   "id": "letter-e",
   "text": "eu.",
   "lang": "fr",
-  "expect": "eu"
+  "expect": "eu",
+  "alts": [
+   "E.",
+   "e."
+  ]
  },
  {
   "id": "f-en",
@@ -201,7 +205,11 @@
   "id": "i-fr",
   "text": "un iguane.",
   "lang": "fr",
-  "expect": "un iguane"
+  "expect": "un iguane",
+  "alts": [
+   "un iguane !",
+   "Un iguane."
+  ]
  },
  {
   "id": "i-phrase",
@@ -213,7 +221,11 @@
   "id": "letter-i",
   "text": "i.",
   "lang": "fr",
-  "expect": "i"
+  "expect": "i",
+  "alts": [
+   "I.",
+   "i !"
+  ]
  },
  {
   "id": "j-en",
@@ -261,7 +273,11 @@
   "id": "letter-k",
   "text": "ka.",
   "lang": "fr",
-  "expect": "ka"
+  "expect": "ka",
+  "alts": [
+   "K.",
+   "ka !"
+  ]
  },
  {
   "id": "l-en",
@@ -309,7 +325,11 @@
   "id": "letter-m",
   "text": "emme.",
   "lang": "fr",
-  "expect": "emme"
+  "expect": "emme",
+  "alts": [
+   "M.",
+   "èm."
+  ]
  },
  {
   "id": "n-en",
@@ -321,7 +341,11 @@
   "id": "n-fr",
   "text": "un nid.",
   "lang": "fr",
-  "expect": "un nid"
+  "expect": "un nid",
+  "alts": [
+   "un nid !",
+   "Un nid."
+  ]
  },
  {
   "id": "n-phrase",
@@ -393,13 +417,21 @@
   "id": "q-fr",
   "text": "un quetzal.",
   "lang": "fr",
-  "expect": "un quetzal"
+  "expect": "un quetzal",
+  "alts": [
+   "un quetzal !",
+   "Un quetzal."
+  ]
  },
  {
   "id": "q-phrase",
   "text": "C'est un quetzal !",
   "lang": "fr",
-  "expect": "c'est un quetzal"
+  "expect": "c'est un quetzal",
+  "alts": [
+   "C'est un quetzal.",
+   "C'est un quetzal !"
+  ]
  },
  {
   "id": "letter-q",
@@ -501,7 +533,11 @@
   "id": "letter-u",
   "text": "u.",
   "lang": "fr",
-  "expect": "u"
+  "expect": "u",
+  "alts": [
+   "U.",
+   "u !"
+  ]
  },
  {
   "id": "v-en",
@@ -687,7 +723,11 @@
   "id": "number-1",
   "text": "un.",
   "lang": "fr",
-  "expect": "un"
+  "expect": "un",
+  "alts": [
+   "Un !",
+   "Un."
+  ]
  },
  {
   "id": "number-2",
@@ -717,7 +757,11 @@
   "id": "number-6",
   "text": "six.",
   "lang": "fr",
-  "expect": "six"
+  "expect": "six",
+  "alts": [
+   "six !",
+   "Six."
+  ]
  },
  {
   "id": "number-7",

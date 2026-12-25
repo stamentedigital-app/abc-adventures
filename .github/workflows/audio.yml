@@ -5,6 +5,7 @@ on:
     paths:
       - 'tools/audio_list.json'
       - 'tools/generate_audio.py'
+      - 'tools/redo.txt'
       - '.github/workflows/audio.yml'
   workflow_dispatch:
 
@@ -38,6 +39,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add french/audio tools/audio_check.txt
+          rm -f tools/redo.txt
+          git add -A french/audio tools/audio_check.txt tools/audio_results.json tools/redo.txt
           git commit -m "Add pronunciation audio" || echo "Nothing new to save"
           git push

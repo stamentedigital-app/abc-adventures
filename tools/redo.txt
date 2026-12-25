@@ -1,0 +1,11 @@
+letter-e
+letter-i
+letter-k
+letter-m
+letter-u
+number-1
+number-6
+n-fr
+i-fr
+q-fr
+q-phrase

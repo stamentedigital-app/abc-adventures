@@ -1,0 +1,818 @@
+{
+ "a-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Avocado",
+  "expected": "Avocado"
+ },
+ "a-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Un avocat",
+  "expected": "un avocat"
+ },
+ "a-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un avocat.",
+  "expected": "c'est un avocat"
+ },
+ "letter-a": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Ah !",
+  "expected": "a"
+ },
+ "b-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "boat",
+  "expected": "Boat"
+ },
+ "b-fr": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Un bateau",
+  "expected": "un bateau"
+ },
+ "b-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un bateau.",
+  "expected": "c'est un bateau"
+ },
+ "letter-b": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "B",
+  "expected": "bé"
+ },
+ "c-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "camel",
+  "expected": "Camel"
+ },
+ "c-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Un chameau",
+  "expected": "un chameau"
+ },
+ "c-phrase": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "C'est un chameau.",
+  "expected": "c'est un chameau"
+ },
+ "letter-c": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C",
+  "expected": "cé"
+ },
+ "d-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Dolphin",
+  "expected": "Dolphin"
+ },
+ "d-fr": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Un dauphin",
+  "expected": "un dauphin"
+ },
+ "d-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un dauphin.",
+  "expected": "c'est un dauphin"
+ },
+ "letter-d": {
+  "engine": "piper-1.0",
+  "score": 1.0,
+  "heard": "D",
+  "expected": "dé"
+ },
+ "e-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Elephant",
+  "expected": "Elephant"
+ },
+ "e-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Un éléphant",
+  "expected": "un éléphant"
+ },
+ "e-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un éléphant.",
+  "expected": "c'est un éléphant"
+ },
+ "letter-e": {
+  "engine": "piper-1.15",
+  "score": 0.4,
+  "heard": "Oui.",
+  "expected": "eu"
+ },
+ "f-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "flower",
+  "expected": "Flower"
+ },
+ "f-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "une fleur",
+  "expected": "une fleur"
+ },
+ "f-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est une fleur.",
+  "expected": "c'est une fleur"
+ },
+ "letter-f": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "F",
+  "expected": "effe"
+ },
+ "g-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Gorilla.",
+  "expected": "Gorilla"
+ },
+ "g-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "un gorille",
+  "expected": "un gorille"
+ },
+ "g-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un gorille.",
+  "expected": "c'est un gorille"
+ },
+ "letter-g": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "J'ai",
+  "expected": "gé"
+ },
+ "h-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Helicopter",
+  "expected": "Helicopter"
+ },
+ "h-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Un hélicoptère",
+  "expected": "un hélicoptère"
+ },
+ "h-phrase": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "C'est un hélicoptère.",
+  "expected": "c'est un hélicoptère"
+ },
+ "letter-h": {
+  "engine": "kokoro-0.9-bare",
+  "score": 0.89,
+  "heard": "Lâche",
+  "expected": "ache"
+ },
+ "i-en": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "iguana",
+  "expected": "Iguana"
+ },
+ "i-fr": {
+  "engine": "piper-1.15",
+  "score": 0.75,
+  "heard": "Unigene",
+  "expected": "un iguane"
+ },
+ "i-phrase": {
+  "engine": "kokoro-0.85",
+  "score": 0.9,
+  "heard": "C'est en Igane.",
+  "expected": "c'est un iguane"
+ },
+ "letter-i": {
+  "engine": "kokoro-0.85",
+  "score": 0.5,
+  "heard": "Oui.",
+  "expected": "i"
+ },
+ "j-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Jaguar",
+  "expected": "Jaguar"
+ },
+ "j-fr": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Un Jaguar",
+  "expected": "un jaguar"
+ },
+ "j-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un jaguar.",
+  "expected": "c'est un jaguar"
+ },
+ "letter-j": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "J'y.",
+  "expected": "ji"
+ },
+ "k-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Koala",
+  "expected": "Koala"
+ },
+ "k-fr": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "Un koala.",
+  "expected": "un koala"
+ },
+ "k-phrase": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "C'est un koala.",
+  "expected": "c'est un koala"
+ },
+ "letter-k": {
+  "engine": "piper-1.15",
+  "score": 0.57,
+  "heard": "Tchao!",
+  "expected": "ka"
+ },
+ "l-en": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "Lion",
+  "expected": "Lion"
+ },
+ "l-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Un lion",
+  "expected": "un lion"
+ },
+ "l-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un lion.",
+  "expected": "c'est un lion"
+ },
+ "letter-l": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "L",
+  "expected": "elle"
+ },
+ "m-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Mango",
+  "expected": "Mango"
+ },
+ "m-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "une mangue",
+  "expected": "une mangue"
+ },
+ "m-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est une mangue.",
+  "expected": "c'est une mangue"
+ },
+ "letter-m": {
+  "engine": "piper-1.15",
+  "score": 0.67,
+  "heard": "Om",
+  "expected": "emme"
+ },
+ "n-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Nest",
+  "expected": "Nest"
+ },
+ "n-fr": {
+  "engine": "piper-1.15",
+  "score": 0.44,
+  "heard": "Ani",
+  "expected": "un nid"
+ },
+ "n-phrase": {
+  "engine": "kokoro-0.9-bare",
+  "score": 1.0,
+  "heard": "C'est un nid.",
+  "expected": "c'est un nid"
+ },
+ "letter-n": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "N",
+  "expected": "enne"
+ },
+ "o-en": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "Orca",
+  "expected": "Orca"
+ },
+ "o-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "une orque",
+  "expected": "une orque"
+ },
+ "o-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est une orque.",
+  "expected": "c'est une orque"
+ },
+ "letter-o": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Oh !",
+  "expected": "o"
+ },
+ "p-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Parrot",
+  "expected": "Parrot"
+ },
+ "p-fr": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Un perroquet",
+  "expected": "un perroquet"
+ },
+ "p-phrase": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "C'est un perroquet.",
+  "expected": "c'est un perroquet"
+ },
+ "letter-p": {
+  "engine": "piper-1.0",
+  "score": 1.0,
+  "heard": "P.",
+  "expected": "pé"
+ },
+ "q-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Quetzal",
+  "expected": "Quetzal"
+ },
+ "q-fr": {
+  "engine": "kokoro-0.85",
+  "score": 0.64,
+  "heard": "Enquête sale",
+  "expected": "un quetzal"
+ },
+ "q-phrase": {
+  "engine": "kokoro-1.0",
+  "score": 0.76,
+  "heard": "C'est enquête sale.",
+  "expected": "c'est un quetzal"
+ },
+ "letter-q": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Q",
+  "expected": "ku"
+ },
+ "r-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "robot",
+  "expected": "Robot"
+ },
+ "r-fr": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Un robot",
+  "expected": "un robot"
+ },
+ "r-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un robot.",
+  "expected": "c'est un robot"
+ },
+ "letter-r": {
+  "engine": "kokoro-0.85",
+  "score": 0.86,
+  "heard": "zère",
+  "expected": "erre"
+ },
+ "s-en": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "Snake",
+  "expected": "Snake"
+ },
+ "s-fr": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Un serpent.",
+  "expected": "un serpent"
+ },
+ "s-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un serpent.",
+  "expected": "c'est un serpent"
+ },
+ "letter-s": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "S",
+  "expected": "esse"
+ },
+ "t-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Tiger",
+  "expected": "Tiger"
+ },
+ "t-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Un tigre",
+  "expected": "un tigre"
+ },
+ "t-phrase": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "C'est un tigre !",
+  "expected": "c'est un tigre"
+ },
+ "letter-t": {
+  "engine": "piper-1.0",
+  "score": 1.0,
+  "heard": "T.",
+  "expected": "té"
+ },
+ "u-en": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "Ukulele",
+  "expected": "Ukulele"
+ },
+ "u-fr": {
+  "engine": "kokoro-1.0",
+  "score": 0.9,
+  "heard": "Un uculélé.",
+  "expected": "un ukulélé"
+ },
+ "u-phrase": {
+  "engine": "piper-1.15",
+  "score": 0.94,
+  "heard": "C'est un uculélé.",
+  "expected": "c'est un ukulélé"
+ },
+ "letter-u": {
+  "engine": "kokoro-0.9-bare",
+  "score": 0.67,
+  "heard": "Huit",
+  "expected": "u"
+ },
+ "v-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Volcano",
+  "expected": "Volcano"
+ },
+ "v-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Un volcan",
+  "expected": "un volcan"
+ },
+ "v-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un volcan.",
+  "expected": "c'est un volcan"
+ },
+ "letter-v": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "V",
+  "expected": "vé"
+ },
+ "w-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Wagon",
+  "expected": "Wagon"
+ },
+ "w-fr": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Un wagon",
+  "expected": "un wagon"
+ },
+ "w-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un wagon.",
+  "expected": "c'est un wagon"
+ },
+ "letter-w": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "W",
+  "expected": "double vé"
+ },
+ "x-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Xylophone",
+  "expected": "Xylophone"
+ },
+ "x-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Un xylophone",
+  "expected": "un xylophone"
+ },
+ "x-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un xylophone.",
+  "expected": "c'est un xylophone"
+ },
+ "letter-x": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "X",
+  "expected": "ixe"
+ },
+ "y-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Yo-Yo!",
+  "expected": "Yo-yo"
+ },
+ "y-fr": {
+  "engine": "kokoro-1.0",
+  "score": 0.89,
+  "heard": "A un yo-yo.",
+  "expected": "un yo-yo"
+ },
+ "y-phrase": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un yo-yo.",
+  "expected": "c'est un yo-yo"
+ },
+ "letter-y": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Y",
+  "expected": "i grec"
+ },
+ "z-en": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Zoo",
+  "expected": "Zoo"
+ },
+ "z-fr": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "un zoo",
+  "expected": "un zoo"
+ },
+ "z-phrase": {
+  "engine": "kokoro-1.0",
+  "score": 1.0,
+  "heard": "C'est un zoo.",
+  "expected": "c'est un zoo"
+ },
+ "letter-z": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Z",
+  "expected": "zède"
+ },
+ "color-rouge": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "rouge",
+  "expected": "rouge"
+ },
+ "color-orange": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "orange",
+  "expected": "orange"
+ },
+ "color-jaune": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "jaune",
+  "expected": "jaune"
+ },
+ "color-vert": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "vert",
+  "expected": "vert"
+ },
+ "color-bleu": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "bleu",
+  "expected": "bleu"
+ },
+ "color-violet": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "VIOLET",
+  "expected": "violet"
+ },
+ "color-rose": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "rose",
+  "expected": "rose"
+ },
+ "color-marron": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Marron",
+  "expected": "marron"
+ },
+ "color-noir": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Noir",
+  "expected": "noir"
+ },
+ "color-blanc": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "blanc",
+  "expected": "blanc"
+ },
+ "number-1": {
+  "engine": "kokoro-0.85",
+  "score": 0.0,
+  "heard": "Zoé",
+  "expected": "un"
+ },
+ "number-2": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Deux",
+  "expected": "deux"
+ },
+ "number-3": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "3",
+  "expected": "trois"
+ },
+ "number-4": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "4",
+  "expected": "quatre"
+ },
+ "number-5": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "5",
+  "expected": "cinq"
+ },
+ "number-6": {
+  "engine": "piper-1.15",
+  "score": 0.67,
+  "heard": "Sis.",
+  "expected": "six"
+ },
+ "number-7": {
+  "engine": "piper-1.15",
+  "score": 0.86,
+  "heard": "SET",
+  "expected": "sept"
+ },
+ "number-8": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "8",
+  "expected": "huit"
+ },
+ "number-9": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "neuf",
+  "expected": "neuf"
+ },
+ "number-10": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "10",
+  "expected": "dix"
+ },
+ "word-bonjour": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Bonjour!",
+  "expected": "Bonjour"
+ },
+ "word-au-revoir": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Au revoir.",
+  "expected": "Au revoir"
+ },
+ "word-merci": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Merci",
+  "expected": "Merci"
+ },
+ "word-s-il-te-plait": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "S'il te plaît.",
+  "expected": "S'il te plaît"
+ },
+ "word-oui": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Oui.",
+  "expected": "Oui"
+ },
+ "word-non": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Non.",
+  "expected": "Non"
+ },
+ "talk-cest-un": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est un lion.",
+  "expected": "C'est un lion !"
+ },
+ "talk-cest-une": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "C'est une fleur.",
+  "expected": "C'est une fleur !"
+ },
+ "talk-je-mappelle": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "Je m'appelle Léa.",
+  "expected": "Je m'appelle Léa."
+ },
+ "talk-jai-ans": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "J'ai 5 ans",
+  "expected": "J'ai cinq ans."
+ },
+ "talk-jaime": {
+  "engine": "kokoro-0.85",
+  "score": 1.0,
+  "heard": "J'aime les couleurs !",
+  "expected": "J'aime les couleurs."
+ },
+ "talk-bravo": {
+  "engine": "piper-1.15",
+  "score": 1.0,
+  "heard": "Bravo!",
+  "expected": "Bravo !"
+ }
+}
