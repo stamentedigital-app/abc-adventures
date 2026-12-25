@@ -1,0 +1,278 @@
+Descargando kokoro-v1.0.onnx ...
+Descargando voices-v1.0.bin ...
+[1/136] a-en.mp3  ->  Avocado.
+[2/136] a-fr.mp3  ->  un avocat.
+[3/136] a-phrase.mp3  ->  C'est un avocat !
+[4/136] letter-a.mp3  ->  a.
+[5/136] b-en.mp3  ->  Boat.
+[6/136] b-fr.mp3  ->  un bateau.
+[7/136] b-phrase.mp3  ->  C'est un bateau !
+[8/136] letter-b.mp3  ->  bé.
+[9/136] c-en.mp3  ->  Camel.
+[10/136] c-fr.mp3  ->  un chameau.
+[11/136] c-phrase.mp3  ->  C'est un chameau !
+[12/136] letter-c.mp3  ->  cé.
+[13/136] d-en.mp3  ->  Dolphin.
+[14/136] d-fr.mp3  ->  un dauphin.
+[15/136] d-phrase.mp3  ->  C'est un dauphin !
+[16/136] letter-d.mp3  ->  dé.
+[17/136] e-en.mp3  ->  Elephant.
+[18/136] e-fr.mp3  ->  un éléphant.
+[19/136] e-phrase.mp3  ->  C'est un éléphant !
+[20/136] letter-e.mp3  ->  eu.
+[21/136] f-en.mp3  ->  Flower.
+[22/136] f-fr.mp3  ->  une fleur.
+[23/136] f-phrase.mp3  ->  C'est une fleur !
+[24/136] letter-f.mp3  ->  effe.
+[25/136] g-en.mp3  ->  Gorilla.
+[26/136] g-fr.mp3  ->  un gorille.
+[27/136] g-phrase.mp3  ->  C'est un gorille !
+[28/136] letter-g.mp3  ->  gé.
+[29/136] h-en.mp3  ->  Helicopter.
+[30/136] h-fr.mp3  ->  un hélicoptère.
+[31/136] h-phrase.mp3  ->  C'est un hélicoptère !
+[32/136] letter-h.mp3  ->  ache.
+[33/136] i-en.mp3  ->  Iguana.
+[34/136] i-fr.mp3  ->  un iguane.
+[35/136] i-phrase.mp3  ->  C'est un iguane !
+[36/136] letter-i.mp3  ->  i.
+[37/136] j-en.mp3  ->  Jaguar.
+[38/136] j-fr.mp3  ->  un jaguar.
+[39/136] j-phrase.mp3  ->  C'est un jaguar !
+[40/136] letter-j.mp3  ->  ji.
+[41/136] k-en.mp3  ->  Koala.
+[42/136] k-fr.mp3  ->  un koala.
+[43/136] k-phrase.mp3  ->  C'est un koala !
+[44/136] letter-k.mp3  ->  ka.
+[45/136] l-en.mp3  ->  Lion.
+[46/136] l-fr.mp3  ->  un lion.
+[47/136] l-phrase.mp3  ->  C'est un lion !
+[48/136] letter-l.mp3  ->  elle.
+[49/136] m-en.mp3  ->  Mango.
+[50/136] m-fr.mp3  ->  une mangue.
+[51/136] m-phrase.mp3  ->  C'est une mangue !
+[52/136] letter-m.mp3  ->  emme.
+[53/136] n-en.mp3  ->  Nest.
+[54/136] n-fr.mp3  ->  un nid.
+[55/136] n-phrase.mp3  ->  C'est un nid !
+[56/136] letter-n.mp3  ->  enne.
+[57/136] o-en.mp3  ->  Orca.
+[58/136] o-fr.mp3  ->  une orque.
+[59/136] o-phrase.mp3  ->  C'est une orque !
+[60/136] letter-o.mp3  ->  o.
+[61/136] p-en.mp3  ->  Parrot.
+[62/136] p-fr.mp3  ->  un perroquet.
+[63/136] p-phrase.mp3  ->  C'est un perroquet !
+[64/136] letter-p.mp3  ->  pé.
+[65/136] q-en.mp3  ->  Quetzal.
+[66/136] q-fr.mp3  ->  un quetzal.
+[67/136] q-phrase.mp3  ->  C'est un quetzal !
+[68/136] letter-q.mp3  ->  ku.
+[69/136] r-en.mp3  ->  Robot.
+[70/136] r-fr.mp3  ->  un robot.
+[71/136] r-phrase.mp3  ->  C'est un robot !
+[72/136] letter-r.mp3  ->  erre.
+[73/136] s-en.mp3  ->  Snake.
+[74/136] s-fr.mp3  ->  un serpent.
+[75/136] s-phrase.mp3  ->  C'est un serpent !
+[76/136] letter-s.mp3  ->  esse.
+[77/136] t-en.mp3  ->  Tiger.
+[78/136] t-fr.mp3  ->  un tigre.
+[79/136] t-phrase.mp3  ->  C'est un tigre !
+[80/136] letter-t.mp3  ->  té.
+[81/136] u-en.mp3  ->  Ukulele.
+[82/136] u-fr.mp3  ->  un ukulélé.
+[83/136] u-phrase.mp3  ->  C'est un ukulélé !
+[84/136] letter-u.mp3  ->  u.
+[85/136] v-en.mp3  ->  Volcano.
+[86/136] v-fr.mp3  ->  un volcan.
+[87/136] v-phrase.mp3  ->  C'est un volcan !
+[88/136] letter-v.mp3  ->  vé.
+[89/136] w-en.mp3  ->  Wagon.
+[90/136] w-fr.mp3  ->  un wagon.
+[91/136] w-phrase.mp3  ->  C'est un wagon !
+[92/136] letter-w.mp3  ->  double vé.
+[93/136] x-en.mp3  ->  Xylophone.
+[94/136] x-fr.mp3  ->  un xylophone.
+[95/136] x-phrase.mp3  ->  C'est un xylophone !
+[96/136] letter-x.mp3  ->  ixe.
+[97/136] y-en.mp3  ->  Yo-yo.
+[98/136] y-fr.mp3  ->  un yo-yo.
+[99/136] y-phrase.mp3  ->  C'est un yo-yo !
+[100/136] letter-y.mp3  ->  i grec.
+[101/136] z-en.mp3  ->  Zoo.
+[102/136] z-fr.mp3  ->  un zoo.
+[103/136] z-phrase.mp3  ->  C'est un zoo !
+[104/136] letter-z.mp3  ->  zède.
+[105/136] color-rouge.mp3  ->  rouge.
+[106/136] color-orange.mp3  ->  orange.
+[107/136] color-jaune.mp3  ->  jaune.
+[108/136] color-vert.mp3  ->  vert.
+[109/136] color-bleu.mp3  ->  bleu.
+[110/136] color-violet.mp3  ->  violet.
+[111/136] color-rose.mp3  ->  rose.
+[112/136] color-marron.mp3  ->  marron.
+[113/136] color-noir.mp3  ->  noir.
+[114/136] color-blanc.mp3  ->  blanc.
+[115/136] number-1.mp3  ->  un.
+[116/136] number-2.mp3  ->  deux.
+[117/136] number-3.mp3  ->  trois.
+[118/136] number-4.mp3  ->  quatre.
+[119/136] number-5.mp3  ->  cinq.
+[120/136] number-6.mp3  ->  six.
+[121/136] number-7.mp3  ->  sept.
+[122/136] number-8.mp3  ->  huit.
+[123/136] number-9.mp3  ->  neuf.
+[124/136] number-10.mp3  ->  dix.
+[125/136] word-bonjour.mp3  ->  Bonjour !
+[126/136] word-au-revoir.mp3  ->  Au revoir !
+[127/136] word-merci.mp3  ->  Merci !
+[128/136] word-s-il-te-plait.mp3  ->  S'il te plaît.
+[129/136] word-oui.mp3  ->  Oui.
+[130/136] word-non.mp3  ->  Non.
+[131/136] talk-cest-un.mp3  ->  C'est un lion !
+[132/136] talk-cest-une.mp3  ->  C'est une fleur !
+[133/136] talk-je-mappelle.mp3  ->  Je m'appelle Léa.
+[134/136] talk-jai-ans.mp3  ->  J'ai cinq ans.
+[135/136] talk-jaime.mp3  ->  J'aime les couleurs.
+[136/136] talk-bravo.mp3  ->  Bravo !
+
+Revisión con reconocimiento de voz:
+  OK        a-en                 esperado: 'Avocado'                    oído: 'Avocado'
+  OK        a-fr                 esperado: 'un avocat'                  oído: 'Un avocat'
+  OK        a-phrase             esperado: "c'est un avocat"            oído: "Et c'est un avocat."
+  ESCUCHAR  letter-a             (nombre de letra: revísalo de oído)
+  OK        b-en                 esperado: 'Boat'                       oído: 'boat'
+  REVISAR   b-fr                 esperado: 'un bateau'                  oído: 'Un bête tôt.'
+  OK        b-phrase             esperado: "c'est un bateau"            oído: "Et c'est un bateau."
+  ESCUCHAR  letter-b             (nombre de letra: revísalo de oído)
+  OK        c-en                 esperado: 'Camel'                      oído: 'Camel.'
+  OK        c-fr                 esperado: 'un chameau'                 oído: 'Un chameau.'
+  OK        c-phrase             esperado: "c'est un chameau"           oído: "Et c'est un chameau."
+  ESCUCHAR  letter-c             (nombre de letra: revísalo de oído)
+  OK        d-en                 esperado: 'Dolphin'                    oído: 'Dolphin'
+  OK        d-fr                 esperado: 'un dauphin'                 oído: 'Un dauphagne.'
+  OK        d-phrase             esperado: "c'est un dauphin"           oído: "Et c'est en dauphane."
+  ESCUCHAR  letter-d             (nombre de letra: revísalo de oído)
+  OK        e-en                 esperado: 'Elephant'                   oído: 'Elephant'
+  OK        e-fr                 esperado: 'un éléphant'                oído: 'Un éléphant'
+  OK        e-phrase             esperado: "c'est un éléphant"          oído: "Et c'est un éléphant."
+  ESCUCHAR  letter-e             (nombre de letra: revísalo de oído)
+  OK        f-en                 esperado: 'Flower'                     oído: 'Flower.'
+  OK        f-fr                 esperado: 'une fleur'                  oído: 'Une fleur'
+  OK        f-phrase             esperado: "c'est une fleur"            oído: "Et c'est une fleur."
+  ESCUCHAR  letter-f             (nombre de letra: revísalo de oído)
+  OK        g-en                 esperado: 'Gorilla'                    oído: 'Gorilla'
+  OK        g-fr                 esperado: 'un gorille'                 oído: 'un gorille'
+  OK        g-phrase             esperado: "c'est un gorille"           oído: "C'est un gorillet."
+  ESCUCHAR  letter-g             (nombre de letra: revísalo de oído)
+  OK        h-en                 esperado: 'Helicopter'                 oído: 'Helicopter'
+  OK        h-fr                 esperado: 'un hélicoptère'             oído: 'Un hélicoptère.'
+  OK        h-phrase             esperado: "c'est un hélicoptère"       oído: "C'est en hélicoptère."
+  ESCUCHAR  letter-h             (nombre de letra: revísalo de oído)
+  OK        i-en                 esperado: 'Iguana'                     oído: 'Ziguana'
+  REVISAR   i-fr                 esperado: 'un iguane'                  oído: 'On y gagne !'
+  OK        i-phrase             esperado: "c'est un iguane"            oído: "Et c'est en Higan."
+  ESCUCHAR  letter-i             (nombre de letra: revísalo de oído)
+  OK        j-en                 esperado: 'Jaguar'                     oído: 'Jaguar'
+  OK        j-fr                 esperado: 'un jaguar'                  oído: 'Un jaguar'
+  OK        j-phrase             esperado: "c'est un jaguar"            oído: "Et c'est un jaguar."
+  ESCUCHAR  letter-j             (nombre de letra: revísalo de oído)
+  OK        k-en                 esperado: 'Koala'                      oído: 'Koala'
+  REVISAR   k-fr                 esperado: 'un koala'                   oído: "L'encore est là."
+  REVISAR   k-phrase             esperado: "c'est un koala"             oído: "Et c'est encore là."
+  ESCUCHAR  letter-k             (nombre de letra: revísalo de oído)
+  REVISAR   l-en                 esperado: 'Lion'                       oído: 'The lion.'
+  REVISAR   l-fr                 esperado: 'un lion'                    oído: 'Euh, Lyon...'
+  OK        l-phrase             esperado: "c'est un lion"              oído: "Et c'est un lion."
+  ESCUCHAR  letter-l             (nombre de letra: revísalo de oído)
+  OK        m-en                 esperado: 'Mango'                      oído: 'Mango'
+  OK        m-fr                 esperado: 'une mangue'                 oído: 'Une mangue.'
+  OK        m-phrase             esperado: "c'est une mangue"           oído: "Et c'est une mangue."
+  ESCUCHAR  letter-m             (nombre de letra: revísalo de oído)
+  OK        n-en                 esperado: 'Nest'                       oído: 'Nest'
+  OK        n-fr                 esperado: 'un nid'                     oído: 'Un nid.'
+  OK        n-phrase             esperado: "c'est un nid"               oído: "C'est un nid."
+  ESCUCHAR  letter-n             (nombre de letra: revísalo de oído)
+  OK        o-en                 esperado: 'Orca'                       oído: 'LORCA'
+  OK        o-fr                 esperado: 'une orque'                  oído: 'UNE ORQUE'
+  OK        o-phrase             esperado: "c'est une orque"            oído: "C'est une orgue."
+  ESCUCHAR  letter-o             (nombre de letra: revísalo de oído)
+  OK        p-en                 esperado: 'Parrot'                     oído: 'Parrot'
+  OK        p-fr                 esperado: 'un perroquet'               oído: 'Un perroquet.'
+  OK        p-phrase             esperado: "c'est un perroquet"         oído: "C'est un perroquet."
+  ESCUCHAR  letter-p             (nombre de letra: revísalo de oído)
+  REVISAR   q-en                 esperado: 'Quetzal'                    oído: "You're quite so."
+  REVISAR   q-fr                 esperado: 'un quetzal'                 oído: "L'inquiétisale."
+  REVISAR   q-phrase             esperado: "c'est un quetzal"           oído: "Et c'est en quête sale."
+  ESCUCHAR  letter-q             (nombre de letra: revísalo de oído)
+  OK        r-en                 esperado: 'Robot'                      oído: 'Robot'
+  REVISAR   r-fr                 esperado: 'un robot'                   oído: 'Un rebouille.'
+  OK        r-phrase             esperado: "c'est un robot"             oído: "et c'est un robot"
+  ESCUCHAR  letter-r             (nombre de letra: revísalo de oído)
+  OK        s-en                 esperado: 'Snake'                      oído: 'a snake'
+  OK        s-fr                 esperado: 'un serpent'                 oído: 'Un serpent'
+  OK        s-phrase             esperado: "c'est un serpent"           oído: "Et c'est un serpent."
+  ESCUCHAR  letter-s             (nombre de letra: revísalo de oído)
+  OK        t-en                 esperado: 'Tiger'                      oído: 'Tiger'
+  OK        t-fr                 esperado: 'un tigre'                   oído: 'un tigre'
+  OK        t-phrase             esperado: "c'est un tigre"             oído: "C'est un tigre."
+  ESCUCHAR  letter-t             (nombre de letra: revísalo de oído)
+  REVISAR   u-en                 esperado: 'Ukulele'                    oído: 'Yooka-Laylee'
+  OK        u-fr                 esperado: 'un ukulélé'                 oído: 'Un nukulele.'
+  REVISAR   u-phrase             esperado: "c'est un ukulélé"           oído: "C'est en eucléaire."
+  ESCUCHAR  letter-u             (nombre de letra: revísalo de oído)
+  OK        v-en                 esperado: 'Volcano'                    oído: 'Volcano'
+  OK        v-fr                 esperado: 'un volcan'                  oído: 'Un volcan'
+  OK        v-phrase             esperado: "c'est un volcan"            oído: "Et c'est un volcan."
+  ESCUCHAR  letter-v             (nombre de letra: revísalo de oído)
+  OK        w-en                 esperado: 'Wagon'                      oído: 'Wagon'
+  OK        w-fr                 esperado: 'un wagon'                   oído: 'Un vagone.'
+  OK        w-phrase             esperado: "c'est un wagon"             oído: "Et c'est un wagon."
+  ESCUCHAR  letter-w             (nombre de letra: revísalo de oído)
+  OK        x-en                 esperado: 'Xylophone'                  oído: 'Xylophone'
+  OK        x-fr                 esperado: 'un xylophone'               oído: 'Un xylophone.'
+  OK        x-phrase             esperado: "c'est un xylophone"         oído: "Et c'est un xylophone."
+  ESCUCHAR  letter-x             (nombre de letra: revísalo de oído)
+  OK        y-en                 esperado: 'Yo-yo'                      oído: 'Yo-yo!'
+  OK        y-fr                 esperado: 'un yo-yo'                   oído: 'Un zio-yo.'
+  OK        y-phrase             esperado: "c'est un yo-yo"             oído: "C'est un yo-yo."
+  ESCUCHAR  letter-y             (nombre de letra: revísalo de oído)
+  OK        z-en                 esperado: 'Zoo'                        oído: 'Zoo.'
+  OK        z-fr                 esperado: 'un zoo'                     oído: 'Un zoo.'
+  OK        z-phrase             esperado: "c'est un zoo"               oído: "Et c'est un zoo."
+  ESCUCHAR  letter-z             (nombre de letra: revísalo de oído)
+  OK        color-rouge          esperado: 'rouge'                      oído: 'rouge'
+  OK        color-orange         esperado: 'orange'                     oído: 'LORANGE'
+  OK        color-jaune          esperado: 'jaune'                      oído: 'jaune'
+  REVISAR   color-vert           esperado: 'vert'                       oído: 'verre'
+  REVISAR   color-bleu           esperado: 'bleu'                       oído: "C'est bleu."
+  OK        color-violet         esperado: 'violet'                     oído: 'au violet.'
+  OK        color-rose           esperado: 'rose'                       oído: 'Rose.'
+  REVISAR   color-marron         esperado: 'marron'                     oído: 'Zmarrung'
+  OK        color-noir           esperado: 'noir'                       oído: 'Noir'
+  REVISAR   color-blanc          esperado: 'blanc'                      oído: "C'est Blonde !"
+  REVISAR   number-1             esperado: 'un'                         oído: 'Zon'
+  REVISAR   number-2             esperado: 'deux'                       oído: 'Idu'
+  REVISAR   number-3             esperado: 'trois'                      oído: 'Drouet.'
+  REVISAR   number-4             esperado: 'quatre'                     oído: 'Igatre'
+  REVISAR   number-5             esperado: 'cinq'                       oído: 'Zanke.'
+  REVISAR   number-6             esperado: 'six'                        oído: 'Zisa'
+  REVISAR   number-7             esperado: 'sept'                       oído: 'Z.'
+  REVISAR   number-8             esperado: 'huit'                       oído: '8'
+  REVISAR   number-9             esperado: 'neuf'                       oído: '9'
+  REVISAR   number-10            esperado: 'dix'                        oído: 'Diss'
+  OK        word-bonjour         esperado: 'Bonjour'                    oído: 'Bonjour.'
+  REVISAR   word-au-revoir       esperado: 'Au revoir'                  oído: 'Et on revoit.'
+  OK        word-merci           esperado: 'Merci'                      oído: 'Merci'
+  REVISAR   word-s-il-te-plait   esperado: "S'il te plaît"              oído: 'Aussi le tout, plaît !'
+  OK        word-oui             esperado: 'Oui'                        oído: 'Oui.'
+  REVISAR   word-non             esperado: 'Non'                        oído: "C'est non."
+  OK        talk-cest-un         esperado: "C'est un lion !"            oído: "Et c'est un lion."
+  OK        talk-cest-une        esperado: "C'est une fleur !"          oído: "Et c'est une fleur."
+  OK        talk-je-mappelle     esperado: "Je m'appelle Léa."          oído: "Je m'appelle Léa."
+  REVISAR   talk-jai-ans         esperado: "J'ai cinq ans."             oído: 'EG-5ON'
+  OK        talk-jaime           esperado: "J'aime les couleurs."       oído: "J'aime les couleurs."
+  OK        talk-bravo           esperado: 'Bravo !'                    oído: 'Et bravo !'
+
+Escucha estos audios: b-fr, i-fr, k-fr, k-phrase, l-en, l-fr, q-en, q-fr, q-phrase, r-fr, u-en, u-phrase, color-vert, color-bleu, color-marron, color-blanc, number-1, number-2, number-3, number-4, number-5, number-6, number-7, number-8, number-9, number-10, word-au-revoir, word-s-il-te-plait, word-non, talk-jai-ans
