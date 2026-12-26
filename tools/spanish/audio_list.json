@@ -189,7 +189,10 @@
 "id": "k-es",
 "text": "un koala.",
 "lang": "es",
-"expect": "un koala"
+"expect": "un koala",
+"alts": [
+"Un koala."
+]
 },
 {
 "id": "k-phrase",
@@ -255,7 +258,8 @@
 "id": "nn-en",
 "text": "Rhea.",
 "lang": "en",
-"expect": "Rhea"
+"expect": "Rhea",
+"phonemes": "ɹˈiːə."
 },
 {
 "id": "nn-es",
@@ -771,7 +775,10 @@
 "id": "word-hola",
 "text": "¡Hola!",
 "lang": "es",
-"expect": "¡Hola!"
+"expect": "¡Hola!",
+"alts": [
+"Hola."
+]
 },
 {
 "id": "word-adios",

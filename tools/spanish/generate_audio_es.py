@@ -104,14 +104,29 @@ def main():
     from kokoro_onnx import Kokoro
     kok = Kokoro(os.path.join(MODELS, "kokoro-v1.0.onnx"), os.path.join(MODELS, "voices-v1.0.bin"))
 
-    def kokoro(text, lang, speed, code=None):
+    def kokoro(text, lang, speed, code=None, phonemes=False):
         voice, dcode = ("af_heart", "en-us") if lang == "en" else ("ef_dora", "es-419")
-        x, sr = kok.create(text, voice=voice, speed=speed, lang=code or dcode)
+        x, sr = kok.create(text, voice=voice, speed=speed, lang=code or dcode, is_phonemes=phonemes)
         return trim_and_pad(x, sr), sr
+
+    # Whisper often mishears a lone syllable ("e", "te", "sí"). Short clips are also checked
+    # after a short lead-in sentence in the same voice, so the recognizer has some context.
+    CARRIER = {"letter": "Esta es la letra", "number": "El número", "es": "Escucha", "en": "Listen"}
+    carrier_audio = {}
+    def carrier_for(c):
+        kind = "letter" if c["id"].startswith("letter-") else "number" if c["id"].startswith("number-") else c["lang"]
+        if kind not in carrier_audio:
+            x, sr = kokoro(CARRIER[kind] + ",", c["lang"], 0.9)
+            carrier_audio[kind] = (x[: -int(sr * PAD * 0.7)], sr)
+        return CARRIER[kind], carrier_audio[kind]
 
     def candidates(c):
         t = c["text"]; bare = t.strip(" .!¡¿?")
-        out = [("dora-0.85", lambda: kokoro(t, c["lang"], 0.85))]
+        out = []
+        if c.get("phonemes"):
+            out.append(("phon-0.85", lambda: kokoro(c["phonemes"], c["lang"], 0.85, phonemes=True)))
+            out.append(("phon-1.0", lambda: kokoro(c["phonemes"], c["lang"], 1.0, phonemes=True)))
+        out.append(("dora-0.85", lambda: kokoro(t, c["lang"], 0.85)))
         for k, alt in enumerate(c.get("alts", [])):
             out.append((f"alt{k}-0.85", lambda alt=alt: kokoro(alt, c["lang"], 0.85)))
         out.append(("dora-1.0", lambda: kokoro(t, c["lang"], 1.0)))
@@ -141,13 +156,24 @@ def main():
             if not model:
                 best = (1.0, name, x, sr, "")
                 break
-            p = os.path.join(tmp, "c.wav")
-            with wave.open(p, "wb") as w:
-                w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
-                w.writeframes((x * 32767).astype(np.int16).tobytes())
-            segs, _ = model.transcribe(p, language=c["lang"], beam_size=5, condition_on_previous_text=False)
-            heard = " ".join(s.text for s in segs).strip()
+            def hear(audio):
+                p = os.path.join(tmp, "c.wav")
+                with wave.open(p, "wb") as w:
+                    w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+                    w.writeframes((audio * 32767).astype(np.int16).tobytes())
+                segs, _ = model.transcribe(p, language=c["lang"], beam_size=5, condition_on_previous_text=False)
+                return " ".join(s.text for s in segs).strip()
+            heard = hear(x)
             sc = score(heard, c)
+            if sc < 0.8 and len(norm(c["expect"]).split()) <= 2:
+                ctext, (cx, csr) = carrier_for(c)
+                if csr == sr:
+                    h2 = hear(np.concatenate([cx, x]))
+                    n2 = norm(h2, c["lang"]); nc = norm(ctext, c["lang"])
+                    rest = n2[len(nc):].strip() if n2.startswith(nc) else n2
+                    s2 = score(rest, c)
+                    if s2 > sc:
+                        sc, heard = s2, f"[{ctext}] {h2}"
             if best is None or sc > best[0] + 1e-9:
                 best = (sc, name, x, sr, heard)
             if sc >= 0.999:

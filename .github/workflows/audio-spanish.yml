@@ -44,6 +44,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -f tools/spanish/redo.txt
-          git add -A es/audio tools/spanish/audio_check.txt tools/spanish/audio_results.json tools/spanish/redo.txt
+          git add -A es/audio tools/spanish
           git commit -m "Add Spanish audio" || echo "Nothing new to save"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
