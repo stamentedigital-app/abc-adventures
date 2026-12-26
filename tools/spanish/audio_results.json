@@ -1,0 +1,842 @@
+{
+ "a-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Avocado",
+  "expected": "Avocado"
+ },
+ "a-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Un aguacate",
+  "expected": "un aguacate"
+ },
+ "a-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un aguacate!",
+  "expected": "es un aguacate"
+ },
+ "b-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "boat",
+  "expected": "Boat"
+ },
+ "b-es": {
+  "engine": "dora-1.0",
+  "score": 0.89,
+  "heard": "y un barco",
+  "expected": "un barco"
+ },
+ "b-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un barco!",
+  "expected": "es un barco"
+ },
+ "c-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "camel",
+  "expected": "Camel"
+ },
+ "c-es": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "Un camello",
+  "expected": "un camello"
+ },
+ "c-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Es un camello.",
+  "expected": "es un camello"
+ },
+ "d-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "dolphin",
+  "expected": "Dolphin"
+ },
+ "d-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "un delfín",
+  "expected": "un delfín"
+ },
+ "d-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un delfín!",
+  "expected": "es un delfín"
+ },
+ "e-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Elephant",
+  "expected": "Elephant"
+ },
+ "e-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Un elefante!",
+  "expected": "un elefante"
+ },
+ "e-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un elefante!",
+  "expected": "es un elefante"
+ },
+ "f-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Flower",
+  "expected": "Flower"
+ },
+ "f-es": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "Una flor.",
+  "expected": "una flor"
+ },
+ "f-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Es una flor.",
+  "expected": "es una flor"
+ },
+ "g-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Gorilla.",
+  "expected": "Gorilla"
+ },
+ "g-es": {
+  "engine": "dora-1.0",
+  "score": 0.95,
+  "heard": "¡Tun gorila!",
+  "expected": "un gorila"
+ },
+ "g-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un gorila!",
+  "expected": "es un gorila"
+ },
+ "h-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Helicopter",
+  "expected": "Helicopter"
+ },
+ "h-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Un helicóptero.",
+  "expected": "un helicóptero"
+ },
+ "h-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Es un helicóptero.",
+  "expected": "es un helicóptero"
+ },
+ "i-en": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "iguana",
+  "expected": "Iguana"
+ },
+ "i-es": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "una iguana",
+  "expected": "una iguana"
+ },
+ "i-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Es una iguana.",
+  "expected": "es una iguana"
+ },
+ "j-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Jaguar",
+  "expected": "Jaguar"
+ },
+ "j-es": {
+  "engine": "dora-1.0",
+  "score": 0.89,
+  "heard": "¡Tunjaguar!",
+  "expected": "un jaguar"
+ },
+ "j-phrase": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "¡Es un jaguar!",
+  "expected": "es un jaguar"
+ },
+ "k-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Koala",
+  "expected": "Koala"
+ },
+ "k-es": {
+  "engine": "bare-0.9",
+  "score": 0.94,
+  "heard": "¡Zun koala!",
+  "expected": "un koala"
+ },
+ "k-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Es un koala.",
+  "expected": "es un koala"
+ },
+ "l-en": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "Lion",
+  "expected": "Lion"
+ },
+ "l-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Un león.",
+  "expected": "un león"
+ },
+ "l-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un león!",
+  "expected": "es un león"
+ },
+ "m-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "monkey",
+  "expected": "Monkey"
+ },
+ "m-es": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "¡Un mono!",
+  "expected": "un mono"
+ },
+ "m-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un mono!",
+  "expected": "es un mono"
+ },
+ "n-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Nest",
+  "expected": "Nest"
+ },
+ "n-es": {
+  "engine": "dora-1.0",
+  "score": 0.93,
+  "heard": "¡Un naido!",
+  "expected": "un nido"
+ },
+ "n-phrase": {
+  "engine": "dora-0.85",
+  "score": 0.95,
+  "heard": "¡Es un naido!",
+  "expected": "es un nido"
+ },
+ "nn-en": {
+  "engine": "phon-1.0",
+  "score": 1.0,
+  "heard": "[Listen] Listen. Rhea?",
+  "expected": "Rhea"
+ },
+ "nn-es": {
+  "engine": "dora-1.0",
+  "score": 0.82,
+  "heard": "Un Jandú",
+  "expected": "un ñandú"
+ },
+ "nn-phrase": {
+  "engine": "dora-0.85",
+  "score": 0.87,
+  "heard": "Es un yandú.",
+  "expected": "es un ñandú"
+ },
+ "o-en": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "Orca",
+  "expected": "Orca"
+ },
+ "o-es": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "¡Una orca!",
+  "expected": "una orca"
+ },
+ "o-phrase": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "¡Es una orca!",
+  "expected": "es una orca"
+ },
+ "p-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Penguin",
+  "expected": "Penguin"
+ },
+ "p-es": {
+  "engine": "dora-1.0",
+  "score": 0.88,
+  "heard": "¡Es un pingüino!",
+  "expected": "un pingüino"
+ },
+ "p-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¿Es un pinguino?",
+  "expected": "es un pingüino"
+ },
+ "q-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Quetzal",
+  "expected": "Quetzal"
+ },
+ "q-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Un quetzal.",
+  "expected": "un quetzal"
+ },
+ "q-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un quetzal!",
+  "expected": "es un quetzal"
+ },
+ "r-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "robot",
+  "expected": "Robot"
+ },
+ "r-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Un robot",
+  "expected": "un robot"
+ },
+ "r-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Es un robot.",
+  "expected": "es un robot"
+ },
+ "s-en": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "Snake",
+  "expected": "Snake"
+ },
+ "s-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Una serpiente.",
+  "expected": "una serpiente"
+ },
+ "s-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es una serpiente!",
+  "expected": "es una serpiente"
+ },
+ "t-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Tiger",
+  "expected": "Tiger"
+ },
+ "t-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Un tigre!",
+  "expected": "un tigre"
+ },
+ "t-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un tigre!",
+  "expected": "es un tigre"
+ },
+ "u-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Unicorn",
+  "expected": "Unicorn"
+ },
+ "u-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Un unicornio.",
+  "expected": "un unicornio"
+ },
+ "u-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Es un unicornio.",
+  "expected": "es un unicornio"
+ },
+ "v-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "volcano",
+  "expected": "Volcano"
+ },
+ "v-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Un volcán",
+  "expected": "un volcán"
+ },
+ "v-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un volcán!",
+  "expected": "es un volcán"
+ },
+ "w-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Waffle",
+  "expected": "Waffle"
+ },
+ "w-es": {
+  "engine": "dora-0.85",
+  "score": 0.94,
+  "heard": "¡Un waffle!",
+  "expected": "un wafle"
+ },
+ "w-phrase": {
+  "engine": "dora-0.85",
+  "score": 0.96,
+  "heard": "¡Es un waffle!",
+  "expected": "es un wafle"
+ },
+ "x-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Xylophone",
+  "expected": "Xylophone"
+ },
+ "x-es": {
+  "engine": "dora-0.85",
+  "score": 0.91,
+  "heard": "Un silófono.",
+  "expected": "un xilófono"
+ },
+ "x-phrase": {
+  "engine": "dora-0.85",
+  "score": 0.93,
+  "heard": "Es un silófono.",
+  "expected": "es un xilófono"
+ },
+ "y-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Yo-yo!",
+  "expected": "Yo-yo"
+ },
+ "y-es": {
+  "engine": "dora-0.85",
+  "score": 0.86,
+  "heard": "Un joyo",
+  "expected": "un yoyó"
+ },
+ "y-phrase": {
+  "engine": "dora-0.85",
+  "score": 0.9,
+  "heard": "¡Es un joyó!",
+  "expected": "es un yoyó"
+ },
+ "z-en": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Zoo",
+  "expected": "Zoo"
+ },
+ "z-es": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Un zoológico",
+  "expected": "un zoológico"
+ },
+ "z-phrase": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Es un zoológico.",
+  "expected": "es un zoológico"
+ },
+ "letter-a": {
+  "engine": "dora-0.85",
+  "score": 0.8,
+  "heard": "¡Nah!",
+  "expected": "a"
+ },
+ "letter-b": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Be-",
+  "expected": "be"
+ },
+ "letter-c": {
+  "engine": "dora-0.75",
+  "score": 1.0,
+  "heard": "¡Sé!",
+  "expected": "ce"
+ },
+ "letter-d": {
+  "engine": "bare-0.9",
+  "score": 1.0,
+  "heard": "de",
+  "expected": "de"
+ },
+ "letter-e": {
+  "engine": "dora-0.85",
+  "score": 0.5,
+  "heard": "¡Lez!",
+  "expected": "e"
+ },
+ "letter-f": {
+  "engine": "dora-1.0",
+  "score": 0.86,
+  "heard": "EFED",
+  "expected": "efe"
+ },
+ "letter-g": {
+  "engine": "dora-0.75",
+  "score": 0.29,
+  "heard": "[Esta es la letra] Esta es la letra.  Excel.",
+  "expected": "ge"
+ },
+ "letter-h": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "[Esta es la letra] Esta es la letra H.",
+  "expected": "hache"
+ },
+ "letter-i": {
+  "engine": "dora-0.85",
+  "score": 0.33,
+  "heard": "¡Adiós!",
+  "expected": "i"
+ },
+ "letter-j": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "[Esta es la letra] Esta es la letra. J.",
+  "expected": "jota"
+ },
+ "letter-k": {
+  "engine": "bare-0.9",
+  "score": 0.8,
+  "heard": "cal",
+  "expected": "ka"
+ },
+ "letter-l": {
+  "engine": "bare-0.9",
+  "score": 0.86,
+  "heard": "[Esta es la letra] Esta es la letra.  Vele.",
+  "expected": "ele"
+ },
+ "letter-m": {
+  "engine": "dora-0.85",
+  "score": 0.75,
+  "heard": "[Esta es la letra] Esta es la letra.  Demed.",
+  "expected": "eme"
+ },
+ "letter-n": {
+  "engine": "dora-1.0",
+  "score": 0.86,
+  "heard": "[Esta es la letra] Esta es la letra.  Bene.",
+  "expected": "ene"
+ },
+ "letter-nn": {
+  "engine": "dora-0.75",
+  "score": 0.8,
+  "heard": "[Esta es la letra] Esta es la letra.  Deñez.",
+  "expected": "eñe"
+ },
+ "letter-o": {
+  "engine": "dora-1.0",
+  "score": 0.67,
+  "heard": "¡No!",
+  "expected": "o"
+ },
+ "letter-p": {
+  "engine": "bare-0.9",
+  "score": 1.0,
+  "heard": "[Esta es la letra] Esta es la letra.  P.",
+  "expected": "pe"
+ },
+ "letter-q": {
+  "engine": "bare-0.9",
+  "score": 0.5,
+  "heard": "¡Curios!",
+  "expected": "cu"
+ },
+ "letter-r": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "[Esta es la letra] Esta es la letra R.",
+  "expected": "erre"
+ },
+ "letter-s": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "[Esta es la letra] Esta es la letra S.",
+  "expected": "ese"
+ },
+ "letter-t": {
+  "engine": "dora-0.75",
+  "score": 0.29,
+  "heard": "No sé.",
+  "expected": "te"
+ },
+ "letter-u": {
+  "engine": "dora-0.75",
+  "score": 0.25,
+  "heard": "¡EDUARDO!",
+  "expected": "u"
+ },
+ "letter-v": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Be-",
+  "expected": "ve"
+ },
+ "letter-w": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "W",
+  "expected": "doble ve"
+ },
+ "letter-x": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "[Esta es la letra] Esta es la letra X.",
+  "expected": "equis"
+ },
+ "letter-y": {
+  "engine": "dora-0.75",
+  "score": 0.8,
+  "heard": "[Esta es la letra] Esta es la letra.  Yes.",
+  "expected": "ye"
+ },
+ "letter-z": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "[Esta es la letra] Esta es la letra Z.",
+  "expected": "zeta"
+ },
+ "color-rojo": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Rojo",
+  "expected": "rojo"
+ },
+ "color-naranja": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "Naranja",
+  "expected": "naranja"
+ },
+ "color-amarillo": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Amarillo",
+  "expected": "amarillo"
+ },
+ "color-verde": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Verde",
+  "expected": "verde"
+ },
+ "color-azul": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Azul",
+  "expected": "azul"
+ },
+ "color-morado": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Morado!",
+  "expected": "morado"
+ },
+ "color-rosa": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Rosa",
+  "expected": "rosa"
+ },
+ "color-cafe": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "¡CAFÉ!",
+  "expected": "café"
+ },
+ "color-negro": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "NEGRO",
+  "expected": "negro"
+ },
+ "color-blanco": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Blanco",
+  "expected": "blanco"
+ },
+ "number-1": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "[El número] El numero 1",
+  "expected": "uno"
+ },
+ "number-2": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Dos.",
+  "expected": "dos"
+ },
+ "number-3": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "[El número] El número 3",
+  "expected": "tres"
+ },
+ "number-4": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Cuatro",
+  "expected": "cuatro"
+ },
+ "number-5": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "[El número] El número 5.",
+  "expected": "cinco"
+ },
+ "number-6": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "[El número] El Número 6",
+  "expected": "seis"
+ },
+ "number-7": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Siete",
+  "expected": "siete"
+ },
+ "number-8": {
+  "engine": "dora-1.0",
+  "score": 1.0,
+  "heard": "[El número] El Número 8",
+  "expected": "ocho"
+ },
+ "number-9": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Nueve",
+  "expected": "nueve"
+ },
+ "number-10": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "[El número] El número 10.",
+  "expected": "diez"
+ },
+ "word-hola": {
+  "engine": "alt0-0.85",
+  "score": 0.75,
+  "heard": "¡GOLA!",
+  "expected": "¡Hola!"
+ },
+ "word-adios": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Adiós.",
+  "expected": "¡Adiós!"
+ },
+ "word-gracias": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Gracias.",
+  "expected": "¡Gracias!"
+ },
+ "word-por-favor": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Por favor!",
+  "expected": "Por favor"
+ },
+ "word-si": {
+  "engine": "bare-0.9",
+  "score": 0.8,
+  "heard": "[Escucha] Escucha, así...",
+  "expected": "Sí"
+ },
+ "word-no": {
+  "engine": "bare-0.9",
+  "score": 1.0,
+  "heard": "¡NO!",
+  "expected": "No"
+ },
+ "talk-es-un": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "¡Es un león!",
+  "expected": "¡Es un león!"
+ },
+ "talk-es-una": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Es una flor.",
+  "expected": "¡Es una flor!"
+ },
+ "talk-me-llamo": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Me llamo Lucia.",
+  "expected": "Me llamo Lucía."
+ },
+ "talk-tengo-anos": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Tengo cinco años.",
+  "expected": "Tengo cinco años."
+ },
+ "talk-me-gustan": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Me gustan los colores.",
+  "expected": "Me gustan los colores."
+ },
+ "talk-bravo": {
+  "engine": "dora-0.85",
+  "score": 1.0,
+  "heard": "Muy bien",
+  "expected": "¡Muy bien!"
+ }
+}
