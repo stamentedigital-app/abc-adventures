@@ -55,9 +55,10 @@ svg{display:block}
 .band .w b{display:block;font-size:1.45rem;line-height:1.1}
 .band .w small{font-size:1rem;opacity:.95}
 .band .n{font-weight:700;background:rgba(255,255,255,.28);border-radius:999px;padding:4px 10px;font-size:.9rem}
-.picbox{position:relative;background:#fff;padding:8px 10px 0}
-.picbox img{width:100%;aspect-ratio:1/1;object-fit:contain;display:block}
-.flip{position:absolute;right:14px;top:14px;background:rgba(255,255,255,.92);border-radius:999px;padding:8px 12px;font-weight:700;font-size:.9rem;box-shadow:0 2px 8px rgba(0,0,0,.12);display:flex;align-items:center;gap:6px}
+.picbox{background:#fff;padding:10px 10px 0}
+.picbox img{display:block;width:100%;height:auto;max-height:min(56vh,520px);object-fit:contain;border-radius:14px}
+.fliprow{display:flex;justify-content:center;padding:10px 0 0}
+.flip{background:rgba(255,255,255,.92);border-radius:999px;padding:8px 12px;font-weight:700;font-size:.9rem;box-shadow:0 2px 8px rgba(0,0,0,.12);display:flex;align-items:center;gap:6px}
 .flip i{width:16px;height:16px;border-radius:50%;background:conic-gradient(#ff6b6b,#ffd43b,#69db7c,#4dabf7,#b197fc,#ff6b6b)}
 .flip.line i{background:#fff;border:2px solid #333}
 .sayrow{display:grid;gap:8px;padding:10px 14px 4px}
@@ -315,7 +316,7 @@ $('pages').innerHTML = D.words.map((w, i) => {
   const pal = w.color && w.pal.length ? `<div class="pal"><p>Colors to use · Les couleurs</p><div class="chips">${w.pal.map(fr => { const c = colorHex[fr]; return c ? `<button class="chip" data-a="${c.id}"><i style="background:${c.hex}"></i>${esc(c.fr)} <small>${esc(c.en)}</small></button>` : ''; }).join('')}</div></div>` : '<div style="height:14px"></div>';
   return `<div class="sheet" id="p-${l}"><article class="leaf">
     <div class="band" style="background:${w.tint}"><span class="L">${w.L}${l}</span><span class="w"><b>${esc(w.art + ' ' + w.fr)}</b><small>${esc(w.en)}</small></span><span class="n">${i + 1}/26</span></div>
-    <div class="picbox"><img src="${pic(w, true)}" alt="${esc(w.en)}" loading="${i < 2 ? 'eager' : 'lazy'}" data-l="${i}">${w.color ? `<button class="flip" data-flip="${i}"><i></i><span>Coloring page</span></button>` : ''}</div>
+    <div class="picbox"><img src="${pic(w, true)}" alt="${esc(w.en)}" loading="${i < 2 ? 'eager' : 'lazy'}" data-l="${i}">${w.color ? `<div class="fliprow"><button class="flip" data-flip="${i}"><i></i><span>Coloring page</span></button></div>` : ''}</div>
     <div class="sayrow">
       <button class="sbtn fr" data-a="${l}-fr">${IC.spk}<span>${esc(w.art + ' ' + w.fr)}</span><span class="tag">FRANÇAIS</span></button>
       <button class="sbtn en" data-a="${l}-en">${IC.spk}<span>${esc(w.en)}</span><span class="tag">ENGLISH</span></button>
