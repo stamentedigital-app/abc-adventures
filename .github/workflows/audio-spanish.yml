@@ -1,0 +1,49 @@
+name: Make Spanish audio
+
+on:
+  push:
+    paths:
+      - 'tools/spanish/audio_list.json'
+      - 'tools/spanish/generate_audio_es.py'
+      - 'tools/spanish/redo.txt'
+      - '.github/workflows/audio-spanish.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio-spanish
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            tools/models
+            ~/.cache/huggingface
+          key: kokoro-v1-whisper-medium-es
+      - name: Install the voice tools
+        run: python -m pip install -r tools/requirements.txt
+      - name: Make and check the Spanish and English audio files
+        run: |
+          set +e
+          python tools/spanish/generate_audio_es.py --check 2>&1 | tee tools/spanish/audio_check.txt
+          echo "exit code: ${PIPESTATUS[0]}" >> tools/spanish/audio_check.txt
+          true
+      - name: Save the audio in the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f tools/spanish/redo.txt
+          git add -A es/audio tools/spanish/audio_check.txt tools/spanish/audio_results.json tools/spanish/redo.txt
+          git commit -m "Add Spanish audio" || echo "Nothing new to save"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

@@ -1,0 +1,842 @@
+[
+{
+"id": "a-en",
+"text": "Avocado.",
+"lang": "en",
+"expect": "Avocado"
+},
+{
+"id": "a-es",
+"text": "un aguacate.",
+"lang": "es",
+"expect": "un aguacate"
+},
+{
+"id": "a-phrase",
+"text": "¡Es un aguacate!",
+"lang": "es",
+"expect": "es un aguacate"
+},
+{
+"id": "b-en",
+"text": "Boat.",
+"lang": "en",
+"expect": "Boat"
+},
+{
+"id": "b-es",
+"text": "un barco.",
+"lang": "es",
+"expect": "un barco"
+},
+{
+"id": "b-phrase",
+"text": "¡Es un barco!",
+"lang": "es",
+"expect": "es un barco"
+},
+{
+"id": "c-en",
+"text": "Camel.",
+"lang": "en",
+"expect": "Camel"
+},
+{
+"id": "c-es",
+"text": "un camello.",
+"lang": "es",
+"expect": "un camello"
+},
+{
+"id": "c-phrase",
+"text": "¡Es un camello!",
+"lang": "es",
+"expect": "es un camello"
+},
+{
+"id": "d-en",
+"text": "Dolphin.",
+"lang": "en",
+"expect": "Dolphin"
+},
+{
+"id": "d-es",
+"text": "un delfín.",
+"lang": "es",
+"expect": "un delfín"
+},
+{
+"id": "d-phrase",
+"text": "¡Es un delfín!",
+"lang": "es",
+"expect": "es un delfín"
+},
+{
+"id": "e-en",
+"text": "Elephant.",
+"lang": "en",
+"expect": "Elephant"
+},
+{
+"id": "e-es",
+"text": "un elefante.",
+"lang": "es",
+"expect": "un elefante"
+},
+{
+"id": "e-phrase",
+"text": "¡Es un elefante!",
+"lang": "es",
+"expect": "es un elefante"
+},
+{
+"id": "f-en",
+"text": "Flower.",
+"lang": "en",
+"expect": "Flower"
+},
+{
+"id": "f-es",
+"text": "una flor.",
+"lang": "es",
+"expect": "una flor"
+},
+{
+"id": "f-phrase",
+"text": "¡Es una flor!",
+"lang": "es",
+"expect": "es una flor"
+},
+{
+"id": "g-en",
+"text": "Gorilla.",
+"lang": "en",
+"expect": "Gorilla"
+},
+{
+"id": "g-es",
+"text": "un gorila.",
+"lang": "es",
+"expect": "un gorila"
+},
+{
+"id": "g-phrase",
+"text": "¡Es un gorila!",
+"lang": "es",
+"expect": "es un gorila"
+},
+{
+"id": "h-en",
+"text": "Helicopter.",
+"lang": "en",
+"expect": "Helicopter"
+},
+{
+"id": "h-es",
+"text": "un helicóptero.",
+"lang": "es",
+"expect": "un helicóptero"
+},
+{
+"id": "h-phrase",
+"text": "¡Es un helicóptero!",
+"lang": "es",
+"expect": "es un helicóptero"
+},
+{
+"id": "i-en",
+"text": "Iguana.",
+"lang": "en",
+"expect": "Iguana"
+},
+{
+"id": "i-es",
+"text": "una iguana.",
+"lang": "es",
+"expect": "una iguana"
+},
+{
+"id": "i-phrase",
+"text": "¡Es una iguana!",
+"lang": "es",
+"expect": "es una iguana"
+},
+{
+"id": "j-en",
+"text": "Jaguar.",
+"lang": "en",
+"expect": "Jaguar"
+},
+{
+"id": "j-es",
+"text": "un jaguar.",
+"lang": "es",
+"expect": "un jaguar"
+},
+{
+"id": "j-phrase",
+"text": "¡Es un jaguar!",
+"lang": "es",
+"expect": "es un jaguar"
+},
+{
+"id": "k-en",
+"text": "Koala.",
+"lang": "en",
+"expect": "Koala"
+},
+{
+"id": "k-es",
+"text": "un koala.",
+"lang": "es",
+"expect": "un koala"
+},
+{
+"id": "k-phrase",
+"text": "¡Es un koala!",
+"lang": "es",
+"expect": "es un koala"
+},
+{
+"id": "l-en",
+"text": "Lion.",
+"lang": "en",
+"expect": "Lion"
+},
+{
+"id": "l-es",
+"text": "un león.",
+"lang": "es",
+"expect": "un león"
+},
+{
+"id": "l-phrase",
+"text": "¡Es un león!",
+"lang": "es",
+"expect": "es un león"
+},
+{
+"id": "m-en",
+"text": "Monkey.",
+"lang": "en",
+"expect": "Monkey"
+},
+{
+"id": "m-es",
+"text": "un mono.",
+"lang": "es",
+"expect": "un mono"
+},
+{
+"id": "m-phrase",
+"text": "¡Es un mono!",
+"lang": "es",
+"expect": "es un mono"
+},
+{
+"id": "n-en",
+"text": "Nest.",
+"lang": "en",
+"expect": "Nest"
+},
+{
+"id": "n-es",
+"text": "un nido.",
+"lang": "es",
+"expect": "un nido"
+},
+{
+"id": "n-phrase",
+"text": "¡Es un nido!",
+"lang": "es",
+"expect": "es un nido"
+},
+{
+"id": "nn-en",
+"text": "Rhea.",
+"lang": "en",
+"expect": "Rhea"
+},
+{
+"id": "nn-es",
+"text": "un ñandú.",
+"lang": "es",
+"expect": "un ñandú"
+},
+{
+"id": "nn-phrase",
+"text": "¡Es un ñandú!",
+"lang": "es",
+"expect": "es un ñandú"
+},
+{
+"id": "o-en",
+"text": "Orca.",
+"lang": "en",
+"expect": "Orca"
+},
+{
+"id": "o-es",
+"text": "una orca.",
+"lang": "es",
+"expect": "una orca"
+},
+{
+"id": "o-phrase",
+"text": "¡Es una orca!",
+"lang": "es",
+"expect": "es una orca"
+},
+{
+"id": "p-en",
+"text": "Penguin.",
+"lang": "en",
+"expect": "Penguin"
+},
+{
+"id": "p-es",
+"text": "un pingüino.",
+"lang": "es",
+"expect": "un pingüino"
+},
+{
+"id": "p-phrase",
+"text": "¡Es un pingüino!",
+"lang": "es",
+"expect": "es un pingüino"
+},
+{
+"id": "q-en",
+"text": "Quetzal.",
+"lang": "en",
+"expect": "Quetzal"
+},
+{
+"id": "q-es",
+"text": "un quetzal.",
+"lang": "es",
+"expect": "un quetzal"
+},
+{
+"id": "q-phrase",
+"text": "¡Es un quetzal!",
+"lang": "es",
+"expect": "es un quetzal"
+},
+{
+"id": "r-en",
+"text": "Robot.",
+"lang": "en",
+"expect": "Robot"
+},
+{
+"id": "r-es",
+"text": "un robot.",
+"lang": "es",
+"expect": "un robot"
+},
+{
+"id": "r-phrase",
+"text": "¡Es un robot!",
+"lang": "es",
+"expect": "es un robot"
+},
+{
+"id": "s-en",
+"text": "Snake.",
+"lang": "en",
+"expect": "Snake"
+},
+{
+"id": "s-es",
+"text": "una serpiente.",
+"lang": "es",
+"expect": "una serpiente"
+},
+{
+"id": "s-phrase",
+"text": "¡Es una serpiente!",
+"lang": "es",
+"expect": "es una serpiente"
+},
+{
+"id": "t-en",
+"text": "Tiger.",
+"lang": "en",
+"expect": "Tiger"
+},
+{
+"id": "t-es",
+"text": "un tigre.",
+"lang": "es",
+"expect": "un tigre"
+},
+{
+"id": "t-phrase",
+"text": "¡Es un tigre!",
+"lang": "es",
+"expect": "es un tigre"
+},
+{
+"id": "u-en",
+"text": "Unicorn.",
+"lang": "en",
+"expect": "Unicorn"
+},
+{
+"id": "u-es",
+"text": "un unicornio.",
+"lang": "es",
+"expect": "un unicornio"
+},
+{
+"id": "u-phrase",
+"text": "¡Es un unicornio!",
+"lang": "es",
+"expect": "es un unicornio"
+},
+{
+"id": "v-en",
+"text": "Volcano.",
+"lang": "en",
+"expect": "Volcano"
+},
+{
+"id": "v-es",
+"text": "un volcán.",
+"lang": "es",
+"expect": "un volcán"
+},
+{
+"id": "v-phrase",
+"text": "¡Es un volcán!",
+"lang": "es",
+"expect": "es un volcán"
+},
+{
+"id": "w-en",
+"text": "Waffle.",
+"lang": "en",
+"expect": "Waffle"
+},
+{
+"id": "w-es",
+"text": "un wafle.",
+"lang": "es",
+"expect": "un wafle"
+},
+{
+"id": "w-phrase",
+"text": "¡Es un wafle!",
+"lang": "es",
+"expect": "es un wafle"
+},
+{
+"id": "x-en",
+"text": "Xylophone.",
+"lang": "en",
+"expect": "Xylophone"
+},
+{
+"id": "x-es",
+"text": "un xilófono.",
+"lang": "es",
+"expect": "un xilófono"
+},
+{
+"id": "x-phrase",
+"text": "¡Es un xilófono!",
+"lang": "es",
+"expect": "es un xilófono"
+},
+{
+"id": "y-en",
+"text": "Yo-yo.",
+"lang": "en",
+"expect": "Yo-yo"
+},
+{
+"id": "y-es",
+"text": "un yoyó.",
+"lang": "es",
+"expect": "un yoyó"
+},
+{
+"id": "y-phrase",
+"text": "¡Es un yoyó!",
+"lang": "es",
+"expect": "es un yoyó"
+},
+{
+"id": "z-en",
+"text": "Zoo.",
+"lang": "en",
+"expect": "Zoo"
+},
+{
+"id": "z-es",
+"text": "un zoológico.",
+"lang": "es",
+"expect": "un zoológico"
+},
+{
+"id": "z-phrase",
+"text": "¡Es un zoológico!",
+"lang": "es",
+"expect": "es un zoológico"
+},
+{
+"id": "letter-a",
+"text": "a.",
+"lang": "es",
+"expect": "a"
+},
+{
+"id": "letter-b",
+"text": "be.",
+"lang": "es",
+"expect": "be"
+},
+{
+"id": "letter-c",
+"text": "ce.",
+"lang": "es",
+"expect": "ce"
+},
+{
+"id": "letter-d",
+"text": "de.",
+"lang": "es",
+"expect": "de"
+},
+{
+"id": "letter-e",
+"text": "e.",
+"lang": "es",
+"expect": "e"
+},
+{
+"id": "letter-f",
+"text": "efe.",
+"lang": "es",
+"expect": "efe"
+},
+{
+"id": "letter-g",
+"text": "ge.",
+"lang": "es",
+"expect": "ge"
+},
+{
+"id": "letter-h",
+"text": "hache.",
+"lang": "es",
+"expect": "hache"
+},
+{
+"id": "letter-i",
+"text": "i.",
+"lang": "es",
+"expect": "i"
+},
+{
+"id": "letter-j",
+"text": "jota.",
+"lang": "es",
+"expect": "jota"
+},
+{
+"id": "letter-k",
+"text": "ka.",
+"lang": "es",
+"expect": "ka"
+},
+{
+"id": "letter-l",
+"text": "ele.",
+"lang": "es",
+"expect": "ele"
+},
+{
+"id": "letter-m",
+"text": "eme.",
+"lang": "es",
+"expect": "eme"
+},
+{
+"id": "letter-n",
+"text": "ene.",
+"lang": "es",
+"expect": "ene"
+},
+{
+"id": "letter-nn",
+"text": "eñe.",
+"lang": "es",
+"expect": "eñe"
+},
+{
+"id": "letter-o",
+"text": "o.",
+"lang": "es",
+"expect": "o"
+},
+{
+"id": "letter-p",
+"text": "pe.",
+"lang": "es",
+"expect": "pe"
+},
+{
+"id": "letter-q",
+"text": "cu.",
+"lang": "es",
+"expect": "cu"
+},
+{
+"id": "letter-r",
+"text": "erre.",
+"lang": "es",
+"expect": "erre"
+},
+{
+"id": "letter-s",
+"text": "ese.",
+"lang": "es",
+"expect": "ese"
+},
+{
+"id": "letter-t",
+"text": "te.",
+"lang": "es",
+"expect": "te"
+},
+{
+"id": "letter-u",
+"text": "u.",
+"lang": "es",
+"expect": "u"
+},
+{
+"id": "letter-v",
+"text": "ve.",
+"lang": "es",
+"expect": "ve"
+},
+{
+"id": "letter-w",
+"text": "doble ve.",
+"lang": "es",
+"expect": "doble ve"
+},
+{
+"id": "letter-x",
+"text": "equis.",
+"lang": "es",
+"expect": "equis"
+},
+{
+"id": "letter-y",
+"text": "ye.",
+"lang": "es",
+"expect": "ye"
+},
+{
+"id": "letter-z",
+"text": "zeta.",
+"lang": "es",
+"expect": "zeta"
+},
+{
+"id": "color-rojo",
+"text": "rojo.",
+"lang": "es",
+"expect": "rojo"
+},
+{
+"id": "color-naranja",
+"text": "naranja.",
+"lang": "es",
+"expect": "naranja"
+},
+{
+"id": "color-amarillo",
+"text": "amarillo.",
+"lang": "es",
+"expect": "amarillo"
+},
+{
+"id": "color-verde",
+"text": "verde.",
+"lang": "es",
+"expect": "verde"
+},
+{
+"id": "color-azul",
+"text": "azul.",
+"lang": "es",
+"expect": "azul"
+},
+{
+"id": "color-morado",
+"text": "morado.",
+"lang": "es",
+"expect": "morado"
+},
+{
+"id": "color-rosa",
+"text": "rosa.",
+"lang": "es",
+"expect": "rosa"
+},
+{
+"id": "color-cafe",
+"text": "café.",
+"lang": "es",
+"expect": "café"
+},
+{
+"id": "color-negro",
+"text": "negro.",
+"lang": "es",
+"expect": "negro"
+},
+{
+"id": "color-blanco",
+"text": "blanco.",
+"lang": "es",
+"expect": "blanco"
+},
+{
+"id": "number-1",
+"text": "uno.",
+"lang": "es",
+"expect": "uno"
+},
+{
+"id": "number-2",
+"text": "dos.",
+"lang": "es",
+"expect": "dos"
+},
+{
+"id": "number-3",
+"text": "tres.",
+"lang": "es",
+"expect": "tres"
+},
+{
+"id": "number-4",
+"text": "cuatro.",
+"lang": "es",
+"expect": "cuatro"
+},
+{
+"id": "number-5",
+"text": "cinco.",
+"lang": "es",
+"expect": "cinco"
+},
+{
+"id": "number-6",
+"text": "seis.",
+"lang": "es",
+"expect": "seis"
+},
+{
+"id": "number-7",
+"text": "siete.",
+"lang": "es",
+"expect": "siete"
+},
+{
+"id": "number-8",
+"text": "ocho.",
+"lang": "es",
+"expect": "ocho"
+},
+{
+"id": "number-9",
+"text": "nueve.",
+"lang": "es",
+"expect": "nueve"
+},
+{
+"id": "number-10",
+"text": "diez.",
+"lang": "es",
+"expect": "diez"
+},
+{
+"id": "word-hola",
+"text": "¡Hola!",
+"lang": "es",
+"expect": "¡Hola!"
+},
+{
+"id": "word-adios",
+"text": "¡Adiós!",
+"lang": "es",
+"expect": "¡Adiós!"
+},
+{
+"id": "word-gracias",
+"text": "¡Gracias!",
+"lang": "es",
+"expect": "¡Gracias!"
+},
+{
+"id": "word-por-favor",
+"text": "Por favor.",
+"lang": "es",
+"expect": "Por favor"
+},
+{
+"id": "word-si",
+"text": "Sí.",
+"lang": "es",
+"expect": "Sí"
+},
+{
+"id": "word-no",
+"text": "No.",
+"lang": "es",
+"expect": "No"
+},
+{
+"id": "talk-es-un",
+"text": "¡Es un león!",
+"lang": "es",
+"expect": "¡Es un león!"
+},
+{
+"id": "talk-es-una",
+"text": "¡Es una flor!",
+"lang": "es",
+"expect": "¡Es una flor!"
+},
+{
+"id": "talk-me-llamo",
+"text": "Me llamo Lucía.",
+"lang": "es",
+"expect": "Me llamo Lucía."
+},
+{
+"id": "talk-tengo-anos",
+"text": "Tengo cinco años.",
+"lang": "es",
+"expect": "Tengo cinco años."
+},
+{
+"id": "talk-me-gustan",
+"text": "Me gustan los colores.",
+"lang": "es",
+"expect": "Me gustan los colores."
+},
+{
+"id": "talk-bravo",
+"text": "¡Muy bien!",
+"lang": "es",
+"expect": "¡Muy bien!"
+}
+]
